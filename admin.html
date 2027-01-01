@@ -1508,6 +1508,12 @@
                             setVal('f-hl-' + hi + '-lbl', hl.label);
                             setVal('f-hl-' + hi + '-val', hl.value);
                         }
+                        for (var i = 0; i < 4; i++) {
+                            var st = (h.stats && h.stats[i]) || { value: '', label: '' };
+                            setVal('f-stat-' + i + '-val', st.value);
+                            setVal('f-stat-' + i + '-lbl', st.label);
+                        }
+                        setVal('f-kepsek-photo-url', siteData.profile.kepsekPhotoUrl || '');
                         updatePreviewsAndLabels();
                     }
 
@@ -1741,7 +1747,7 @@
                         var d = String(hp || '').replace(/[^0-9]/g, '');
                         if (d.indexOf('0') === 0) d = '62' + d.slice(1);
                         if (!d) return '';
-                        var msg = "Assalamu'alaikum,\n\n" +
+                        var msg = "Assalamu'alaikum Warahmatullahi Wabarakatuh,\n\n" +
                             "Kami dari Panitia SPMB SMP Muhammadiyah Cipanas mengonfirmasi pendaftaran ananda *" + (nama || '-') + "* " +
                             "(No. Reg: *" + (regNo || '-') + "*).\n\n" +
                             "Mohon konfirmasi untuk tahap verifikasi selanjutnya. Terima kasih.";
