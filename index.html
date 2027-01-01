@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP Muhammadiyah Cipanas — Islami • Cerdas • Berkarakter</title>
+    <!-- Metadata SEO & Pratinjau Media Sosial -->
+    <meta name="description" content="Website resmi SMP Muhammadiyah Cipanas, Jl. Sukasari No. 47, Ds. Sindanglaya, Kec. Cipanas, Kab. Cianjur. Informasi profil sekolah, program Al-Islam & Kemuhammadiyahan, ekstrakurikuler, berita, galeri, dan SPMB 2027/2028.">
+    <meta name="keywords" content="SMP Muhammadiyah Cipanas, SMP Cipanas, sekolah Islam Cianjur, SPMB SMP Muhammadiyah Cipanas, Sindanglaya Cipanas">
+    <meta name="author" content="SMP Muhammadiyah Cipanas">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f2b5b">
+    <!-- Favicon Resmi Sekolah -->
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png">
+    <!-- Open Graph / WhatsApp / Facebook Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="SMP Muhammadiyah Cipanas">
+    <meta property="og:title" content="SMP Muhammadiyah Cipanas — Islami • Cerdas • Berkarakter">
+    <meta property="og:description" content="Portal resmi SMP Muhammadiyah Cipanas, Sindanglaya, Cipanas, Cianjur. Informasi profil, program pendidikan, ekstrakurikuler, berita, dan SPMB 2027/2028.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="SMP Muhammadiyah Cipanas — Islami • Cerdas • Berkarakter">
+    <meta name="twitter:description" content="Portal resmi SMP Muhammadiyah Cipanas, Sindanglaya, Cipanas, Cianjur.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png">
+    <!-- Data Terstruktur Google (Schema.org) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "MiddleSchool",
+            "name": "SMP Muhammadiyah Cipanas",
+            "description": "SMP Muhammadiyah Cipanas memadukan kurikulum nasional, nilai Al-Islam dan Kemuhammadiyahan, serta literasi teknologi.",
+            "logo": "https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png",
+            "image": "https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png",
+            "email": "info@smpmcipanas.sch.id",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Jl. Sukasari No. 47, Ds. Sindanglaya",
+                "addressLocality": "Cipanas",
+                "addressRegion": "Jawa Barat",
+                "addressCountry": "ID"
+            }
+        }
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        /* Konfigurasi Tailwind dalam try/catch agar tetap aman saat preview offline */
+        try {
+            if (typeof tailwind !== 'undefined') {
+                tailwind.config = {
+                    theme: {
+                        extend: {
+                            fontFamily: {
+                                sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+                            },
+                            colors: {
+                                navy: {
+                                    50: '#f0f4f9',
+                                    100: '#dce5f2',
+                                    200: '#bccce6',
+                                    600: '#1d4486',
+                                    700: '#16366d',
+                                    800: '#122c59',
+                                    900: '#0f2b5b',
+                                    950: '#081833'
+                                },
+                                gold: {
+                                    50: '#fdf8eb',
+                                    100: '#f9ecc7',
+                                    400: '#e5b54f',
+                                    500: '#d9a036',
+                                    600: '#b88222'
+                                }
+                            }
+                        }
+                    }
+                };
+            }
+        } catch (cfgErr) {
+            console.warn('Tailwind config skipped:', cfgErr);
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.45s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .pattern-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .pattern-dots-light {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 22px 22px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 selection:bg-gold-400 selection:text-navy-950 overflow-x-hidden">
+
+    <!-- 1. HEADER & NAVIGASI STICKY -->
+    <header id="main-header" class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Resmi Sekolah -->
+                <a href="#beranda" class="flex items-center gap-3 group focus:outline-none min-w-0">
+                    <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-1 shadow-sm group-hover:scale-105 transition-transform shrink-0 overflow-hidden">
+                        <img
+                            src="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png"
+                            alt="Logo SMP Muhammadiyah Cipanas"
+                            class="cms-logo-img w-full h-full object-contain"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                        >
+                        <svg class="w-7 h-7 hidden" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                            <circle cx="20" cy="20" r="16" fill="#0f2b5b"/>
+                            <circle cx="20" cy="20" r="7" fill="#d9a036"/>
+                        </svg>
+                    </div>
+                    <div class="leading-tight min-w-0">
+                        <span class="cms-school-name block text-base sm:text-lg font-extrabold tracking-tight text-navy-900 truncate">SMP Muhammadiyah Cipanas</span>
+                        <span class="cms-school-tagline block text-[11px] font-semibold uppercase tracking-wider text-gold-600 truncate">Islami • Cerdas • Berkarakter</span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1" aria-label="Navigasi Utama">
+                    <a href="#beranda" data-nav-link="beranda" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-navy-900 bg-navy-50 transition whitespace-nowrap">Beranda</a>
+                    <a href="#profil" data-nav-link="profil" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Profil</a>
+                    <a href="#program" data-nav-link="program" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Program</a>
+                    <a href="ekstrakurikuler.html" class="px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Ekstrakurikuler</a>
+                    <a href="#berita" data-nav-link="berita" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Berita</a>
+                    <a href="#galeri" data-nav-link="galeri" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Galeri</a>
+                    <a href="spmb.html" class="px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">SPMB</a>
+                    <a href="#kontak" data-nav-link="kontak" class="desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap">Kontak</a>
+                </nav>
+
+                <!-- Tombol Aksi & Hamburger Mobile -->
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                    <a href="spmb.html" class="hidden sm:inline-flex items-center gap-2 px-4 xl:px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-[13px] xl:text-sm font-bold shadow-lg shadow-navy-900/20 hover:-translate-y-0.5 transition-all whitespace-nowrap">
+                        <span>Daftar SPMB</span>
+                        <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                    <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl text-navy-900 bg-slate-100 hover:bg-slate-200 transition">
+                        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+                        </svg>
+                        <svg id="close-menu-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Menu Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-xl">
+            <div class="px-4 pt-3 pb-5 space-y-1">
+                <a href="#beranda" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-navy-900 bg-navy-50">Beranda</a>
+                <a href="#profil" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Profil Sekolah</a>
+                <a href="#program" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Program Pendidikan</a>
+                <a href="ekstrakurikuler.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Ekstrakurikuler &amp; Ortom</a>
+                <a href="#berita" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Berita &amp; Agenda</a>
+                <a href="#galeri" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Galeri Kegiatan</a>
+                <a href="spmb.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">SPMB 2027/2028</a>
+                <a href="#kontak" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Kontak</a>
+                <div class="pt-2">
+                    <a href="spmb.html" class="mobile-nav-link flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-navy-900 text-white text-sm font-bold shadow-md">
+                        <span>Daftar SPMB Sekarang</span>
+                        <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white">
+            <div class="absolute inset-0 pattern-grid opacity-50 pointer-events-none"></div>
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold-500/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-blue-500/15 blur-3xl pointer-events-none"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 lg:pt-20 lg:pb-24">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Kolom Teks Hero -->
+                    <div class="lg:col-span-7 space-y-7">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 border border-gold-400/40 backdrop-blur-sm text-xs sm:text-sm font-semibold text-gold-100">
+                            <span class="relative flex h-2.5 w-2.5 shrink-0">
+                                <span id="hero-badge-ping" class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-400 opacity-75"></span>
+                                <span id="hero-badge-dot" class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gold-500"></span>
+                            </span>
+                            <span id="hero-badge-text">Sistem Penerimaan Murid Baru (SPMB) 2027/2028 Dibuka</span>
+                        </div>
+
+                        <h1 id="hero-title" class="text-3xl sm:text-4xl lg:text-5xl xl:text-[52px] font-extrabold leading-[1.15] tracking-tight text-white">
+                            Membentuk Generasi <span class="text-gold-400">Islami, Cerdas</span> &amp; Siap Masa Depan
+                        </h1>
+
+                        <p id="hero-subtitle" class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+                            SMP Muhammadiyah Cipanas memadukan kurikulum nasional, pembinaan nilai-nilai Al-Islam dan Kemuhammadiyahan, serta literasi teknologi di lingkungan belajar yang sejuk, aman, dan inspiratif di Sindanglaya, Cipanas, Cianjur.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="spmb.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm sm:text-base shadow-lg shadow-gold-500/25 hover:-translate-y-0.5 transition-all">
+                                Daftar SPMB 2027/2028
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                                </svg>
+                            </a>
+                            <a href="#profil" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm sm:text-base backdrop-blur-sm transition-all">
+                                Jelajahi Profil Sekolah
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Visual Hero (Foto Kustom atau SVG Default) -->
+                    <div class="lg:col-span-5 relative">
+                        <div class="relative rounded-3xl bg-gradient-to-b from-white/15 to-white/5 border border-white/20 p-5 sm:p-6 backdrop-blur-md shadow-2xl">
+                            <div id="hero-media-wrap" class="rounded-2xl overflow-hidden bg-gradient-to-br from-navy-800 to-navy-950 border border-white/10 p-4">
+                                <div id="hero-carousel" class="hidden relative w-full h-64 sm:h-72 rounded-xl overflow-hidden group select-none" aria-roledescription="carousel" aria-label="Galeri Foto Utama Sekolah">
+                                    <div id="hero-carousel-track" class="relative w-full h-full"></div>
+                                    <div id="hero-carousel-caption" class="hidden absolute inset-x-0 bottom-0 z-10 px-4 pt-8 pb-7 bg-gradient-to-t from-navy-950/85 via-navy-950/45 to-transparent text-xs sm:text-sm font-semibold text-white leading-snug pointer-events-none"></div>
+                                    <button id="hero-prev-btn" type="button" aria-label="Foto sebelumnya" class="hidden absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-navy-950/55 hover:bg-navy-950/85 text-white border border-white/20 backdrop-blur-sm items-center justify-center transition sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+                                    </button>
+                                    <button id="hero-next-btn" type="button" aria-label="Foto berikutnya" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-navy-950/55 hover:bg-navy-950/85 text-white border border-white/20 backdrop-blur-sm items-center justify-center transition sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+                                    </button>
+                                    <div id="hero-carousel-dots" class="hidden absolute bottom-2.5 left-1/2 -translate-x-1/2 z-20 items-center gap-1.5 px-2.5 py-1 rounded-full bg-navy-950/45 backdrop-blur-sm"></div>
+                                </div>
+                                <svg id="hero-default-svg" class="w-full h-auto" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Gedung SMP Muhammadiyah Cipanas">
+                                    <defs>
+                                        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#1e3a8a"/>
+                                            <stop offset="1" stop-color="#0f2b5b"/>
+                                        </linearGradient>
+                                        <linearGradient id="goldGlow" x1="320" y1="20" x2="320" y2="120" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#e5b54f" stop-opacity="0.45"/>
+                                            <stop offset="1" stop-color="#e5b54f" stop-opacity="0"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="420" height="260" rx="16" fill="url(#skyGrad)"/>
+                                    <circle cx="330" cy="60" r="48" fill="url(#goldGlow)"/>
+                                    <circle cx="330" cy="60" r="21" fill="#d9a036" fill-opacity="0.9"/>
+                                    <rect x="34" y="42" width="66" height="14" rx="7" fill="white" fill-opacity="0.12"/>
+                                    <rect x="52" y="34" width="44" height="12" rx="6" fill="white" fill-opacity="0.1"/>
+                                    <rect x="95" y="102" width="230" height="120" rx="6" fill="#f8fafc"/>
+                                    <rect x="85" y="94" width="250" height="14" rx="4" fill="#d9a036"/>
+                                    <rect x="46" y="138" width="54" height="84" rx="4" fill="#e2e8f0"/>
+                                    <rect x="320" y="138" width="54" height="84" rx="4" fill="#e2e8f0"/>
+                                    <rect x="40" y="132" width="60" height="10" rx="3" fill="#16366d"/>
+                                    <rect x="320" y="132" width="60" height="10" rx="3" fill="#16366d"/>
+                                    <path d="M135 94L210 56L285 94H135Z" fill="#0f2b5b"/>
+                                    <path d="M150 90L210 62L270 90H150Z" fill="#1d4486"/>
+                                    <circle cx="210" cy="79" r="6" fill="#d9a036"/>
+                                    <g fill="#1d4486" fill-opacity="0.85">
+                                        <rect x="115" y="122" width="26" height="22" rx="3"/>
+                                        <rect x="155" y="122" width="26" height="22" rx="3"/>
+                                        <rect x="239" y="122" width="26" height="22" rx="3"/>
+                                        <rect x="279" y="122" width="26" height="22" rx="3"/>
+                                        <rect x="115" y="158" width="26" height="22" rx="3"/>
+                                        <rect x="155" y="158" width="26" height="22" rx="3"/>
+                                        <rect x="239" y="158" width="26" height="22" rx="3"/>
+                                        <rect x="279" y="158" width="26" height="22" rx="3"/>
+                                    </g>
+                                    <rect x="192" y="156" width="36" height="66" rx="4" fill="#0f2b5b"/>
+                                    <rect x="197" y="162" width="12" height="60" rx="2" fill="#3b82f6" fill-opacity="0.45"/>
+                                    <rect x="211" y="162" width="12" height="60" rx="2" fill="#3b82f6" fill-opacity="0.45"/>
+                                    <rect x="0" y="220" width="420" height="40" fill="#0f766e" fill-opacity="0.35"/>
+                                    <rect x="172" y="220" width="76" height="40" fill="#cbd5e1" fill-opacity="0.35"/>
+                                    <circle cx="28" cy="208" r="18" fill="#10b981" fill-opacity="0.8"/>
+                                    <rect x="25" y="218" width="6" height="14" fill="#78350f"/>
+                                    <circle cx="392" cy="208" r="18" fill="#10b981" fill-opacity="0.8"/>
+                                    <rect x="389" y="218" width="6" height="14" fill="#78350f"/>
+                                </svg>
+                            </div>
+
+                            <div class="mt-4 grid grid-cols-2 gap-3">
+                                <div class="rounded-xl bg-white/10 border border-white/15 p-3.5 flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-gold-500/20 text-gold-400 flex items-center justify-center shrink-0">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+                                        </svg>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <p id="hero-hl-0-lbl" class="text-[11px] text-slate-300">Ciri Khas</p>
+                                        <p id="hero-hl-0-val" class="text-xs sm:text-sm font-bold text-white truncate">Al-Islam &amp; Tahfidz</p>
+                                    </div>
+                                </div>
+                                <div class="rounded-xl bg-white/10 border border-white/15 p-3.5 flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25"/>
+                                        </svg>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <p id="hero-hl-1-lbl" class="text-[11px] text-slate-300">Lokasi Nyaman</p>
+                                        <p id="hero-hl-1-val" class="text-xs sm:text-sm font-bold text-white truncate">Sindanglaya, Cipanas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Baris 4 Statistik Sekolah -->
+                <div id="hero-stats-grid" class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 3. PROFIL SEKOLAH (TAB INTERAKTIF) -->
+        <section id="profil" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-navy-50 text-navy-900 text-xs font-bold uppercase tracking-wider mb-3">Profil Sekolah</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">Mengenal Lebih Dekat <span class="cms-school-name">SMP Muhammadiyah Cipanas</span></h2>
+                    <p class="mt-3 text-slate-600">Komitmen kami menghadirkan pendidikan Islam berkemajuan yang menyeimbangkan kecerdasan intelektual, akhlak mulia, dan keterampilan digital.</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" role="tablist" aria-label="Tab Profil Sekolah">
+                    <button type="button" role="tab" aria-selected="true" data-tab="sambutan" class="profile-tab-btn px-5 py-3 rounded-xl text-sm font-bold transition-all bg-navy-900 text-white shadow-md shadow-navy-900/20">Sambutan Kepala Sekolah</button>
+                    <button type="button" role="tab" aria-selected="false" data-tab="visimisi" class="profile-tab-btn px-5 py-3 rounded-xl text-sm font-bold transition-all bg-slate-100 text-slate-700 hover:bg-navy-50 hover:text-navy-900">Visi &amp; Misi</button>
+                    <button type="button" role="tab" aria-selected="false" data-tab="fasilitas" class="profile-tab-btn px-5 py-3 rounded-xl text-sm font-bold transition-all bg-slate-100 text-slate-700 hover:bg-navy-50 hover:text-navy-900">Fasilitas Sekolah</button>
+                </div>
+
+                <!-- Tab 1: Sambutan -->
+                <div id="tab-sambutan" class="profile-tab-panel fade-in-up">
+                    <div class="rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                        <div class="lg:col-span-4 flex flex-col items-center text-center">
+                            <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-3xl bg-gradient-to-br from-navy-900 to-navy-700 p-2 shadow-xl shadow-navy-900/15">
+                                <div class="w-full h-full rounded-2xl bg-navy-800 flex items-center justify-center overflow-hidden">
+                                    <img id="kepsek-photo-img" src="" alt="Foto Kepala Sekolah" class="hidden w-full h-full object-cover">
+                                    <svg id="kepsek-default-svg" class="w-40 h-40" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Kepala Sekolah">
+                                        <circle cx="80" cy="80" r="80" fill="#16366d"/>
+                                        <circle cx="80" cy="58" r="26" fill="#f1c27d"/>
+                                        <path d="M54 50C54 34 66 25 80 25C94 25 106 34 106 50H54Z" fill="#0f172a"/>
+                                        <path d="M36 148C36 116 54 96 80 96C106 96 124 116 124 148" fill="#0f2b5b"/>
+                                        <path d="M68 96L80 120L92 96" fill="#f8fafc"/>
+                                        <path d="M77 102L80 132L83 102Z" fill="#d9a036"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h3 id="kepsek-name" class="mt-5 text-xl font-extrabold text-navy-900">Kepala Sekolah SMP Muhammadiyah Cipanas</h3>
+                            <p id="kepsek-role" class="text-sm font-semibold text-gold-600">Periode 2027/2028</p>
+                        </div>
+                        <div class="lg:col-span-8 space-y-4">
+                            <svg class="w-10 h-10 text-gold-500/50" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                            </svg>
+                            <p id="kepsek-greeting" class="text-lg font-semibold text-navy-900 leading-relaxed"></p>
+                            <div id="kepsek-body" class="space-y-3 text-slate-600 leading-relaxed"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Visi & Misi -->
+                <div id="tab-visimisi" class="profile-tab-panel hidden fade-in-up">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                        <div class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-navy-900 to-navy-800 text-white p-8 sm:p-10 shadow-xl flex flex-col justify-between">
+                            <div>
+                                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 text-xs font-bold uppercase tracking-wider mb-5">Visi Sekolah</span>
+                                <h3 id="profile-visi" class="text-2xl sm:text-3xl font-extrabold leading-snug"></h3>
+                            </div>
+                            <div class="mt-8 pt-6 border-t border-white/15 flex items-center gap-3 text-sm text-slate-200">
+                                <div class="w-3 h-3 rounded-full bg-gold-400"></div>
+                                <span>Pendidikan Islam Berkemajuan</span>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-7 rounded-3xl bg-slate-50 border border-slate-200 p-8 sm:p-10">
+                            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-100 text-navy-900 text-xs font-bold uppercase tracking-wider mb-5">Misi Utama</span>
+                            <ul id="profile-misi-list" class="space-y-4"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Fasilitas -->
+                <div id="tab-fasilitas" class="profile-tab-panel hidden fade-in-up">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">Masjid &amp; Ruang Tahfidz</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Pusat pembiasaan sholat Dhuha, dzuhur berjamaah, tadarus pagi, dan setoran hafalan Al-Qur’an.</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">Laboratorium IPA</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Mendukung pembelajaran eksperimen Biologi dan Fisika yang aktif dan aman bagi siswa SMP.</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">Lab Komputer &amp; Informatika</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Fasilitas praktik literasi digital, pemrograman dasar, dan pelaksanaan ANBK berbasis komputer.</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">Perpustakaan &amp; Pojok Baca</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Koleksi buku pelajaran, referensi Islami, dan bacaan literasi remaja yang nyaman.</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">Lapangan Olahraga &amp; Upacara</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Area latihan Tapak Suci, futsal, bola voli, kegiatan Hizbul Wathan, dan upacara bendera.</p>
+                        </div>
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6 hover:shadow-lg transition">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-navy-900">UKS &amp; Bimbingan Konseling</h4>
+                            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Layanan kesehatan pertama serta pendampingan psikologis dan akademik yang ramah anak.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROGRAM UNGGULAN & KURIKULUM (KEMBALI DI HALAMAN UTAMA) -->
+        <section id="program" class="py-20 bg-slate-50 pattern-dots-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-gold-100 text-gold-600 text-xs font-bold uppercase tracking-wider mb-3">3 Pilar Program</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">Program Akademik &amp; Pembinaan Karakter</h2>
+                    <p class="mt-3 text-slate-600">Selaras dengan Kurikulum Merdeka dan kurikulum khas Al-Islam, Kemuhammadiyahan, serta Bahasa Arab (ISMUBA).</p>
+                </div>
+
+                <!-- 3 Pilar Utama -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                    <article class="rounded-3xl bg-white border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-navy-900 to-blue-700 text-white flex items-center justify-center mb-5 shadow-md">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-navy-900">Al-Islam &amp; Kemuhammadiyahan</h3>
+                        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">Pembiasaan sholat Dhuha &amp; Dzuhur berjamaah, tahsin &amp; tahfidz Al-Qur’an, kajian akhlak mulia, dan penanaman jiwa dakwah pelajar.</p>
+                        <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-navy-50 text-navy-800 text-xs font-semibold">Tahfidz</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-50 text-navy-800 text-xs font-semibold">ISMUBA</span>
+                            <span class="px-2.5 py-1 rounded-md bg-navy-50 text-navy-800 text-xs font-semibold">Akhlak</span>
+                        </div>
+                    </article>
+
+                    <article class="rounded-3xl bg-white border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-500 to-amber-600 text-navy-950 flex items-center justify-center mb-5 shadow-md">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-navy-900">Sains, Literasi &amp; Teknologi</h3>
+                        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">Pembelajaran aktif berbasis proyek (P5), praktikum laboratorium IPA, penguasaan Informatika, serta literasi digital yang sehat.</p>
+                        <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-gold-50 text-gold-600 text-xs font-semibold">Lab IPA</span>
+                            <span class="px-2.5 py-1 rounded-md bg-gold-50 text-gold-600 text-xs font-semibold">Informatika</span>
+                            <span class="px-2.5 py-1 rounded-md bg-gold-50 text-gold-600 text-xs font-semibold">Proyek P5</span>
+                        </div>
+                    </article>
+
+                    <article class="rounded-3xl bg-white border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center mb-5 shadow-md">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371"/></svg>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-navy-900">Bahasa &amp; Kepemimpinan</h3>
+                        <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">Penguatan komunikasi Bahasa Indonesia, Inggris, dan Arab, latihan public speaking, serta kaderisasi pelajar melalui Ortom Muhammadiyah.</p>
+                        <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold">Bahasa</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold">IPM &amp; HW</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold">Tapak Suci</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Ringkasan Pembiasaan Harian & Pintasan Halaman Ekskul / SPMB -->
+                <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600">07.00 – 07.30</span>
+                            <h4 class="mt-1 font-bold text-navy-900">Sambut 5S &amp; Dhuha</h4>
+                            <p class="mt-1 text-xs text-slate-600">Tadarus pagi dan sholat Dhuha berjamaah.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600">07.30 – 12.00</span>
+                            <h4 class="mt-1 font-bold text-navy-900">Belajar Aktif &amp; Lab</h4>
+                            <p class="mt-1 text-xs text-slate-600">Kurikulum Merdeka, praktikum IPA &amp; TIK.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600">12.00 – 13.00</span>
+                            <h4 class="mt-1 font-bold text-navy-900">Dzuhur &amp; Kultum</h4>
+                            <p class="mt-1 text-xs text-slate-600">Sholat berjamaah dan kultum siswa bergilir.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600">Sore / Terjadwal</span>
+                            <h4 class="mt-1 font-bold text-navy-900">Bakat, Ortom &amp; Ekskul</h4>
+                            <p class="mt-1 text-xs text-slate-600">IPM, Hizbul Wathan, Tapak Suci &amp; olahraga.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+                        <p class="text-sm text-slate-600">Ingin melihat daftar lengkap kegiatan bakat siswa atau alur pendaftaran murid baru?</p>
+                        <div class="flex flex-wrap gap-2.5 shrink-0">
+                            <a href="ekstrakurikuler.html" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-navy-50 hover:bg-navy-100 border border-navy-200 text-navy-900 text-xs sm:text-sm font-bold transition">
+                                Ekstrakurikuler &amp; Ortom &rarr;
+                            </a>
+                            <a href="spmb.html" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-bold transition">
+                                Portal SPMB 2027/2028 &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. BERITA, PRESTASI & AGENDA 2027 -->
+        <section id="berita" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="inline-block px-3.5 py-1.5 rounded-full bg-navy-50 text-navy-900 text-xs font-bold uppercase tracking-wider mb-3">Kabar Sekolah</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">Berita, Prestasi &amp; Agenda 2027</h2>
+                    </div>
+                    <div class="flex flex-wrap gap-2" id="news-filters">
+                        <button type="button" data-filter="semua" class="news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition">Semua</button>
+                        <button type="button" data-filter="Prestasi" class="news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-navy-50 transition">Prestasi</button>
+                        <button type="button" data-filter="Pengumuman" class="news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-navy-50 transition">Pengumuman</button>
+                        <button type="button" data-filter="Kegiatan" class="news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-navy-50 transition">Kegiatan</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <div class="lg:col-span-8">
+                        <div id="news-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-6"></div>
+                    </div>
+                    <aside class="lg:col-span-4">
+                        <div class="rounded-3xl bg-navy-900 text-white p-6 sm:p-7 shadow-xl sticky top-24">
+                            <div class="flex items-center justify-between mb-6">
+                                <h3 class="text-xl font-extrabold">Agenda Mendatang</h3>
+                                <span class="px-2.5 py-1 rounded-md bg-gold-500/20 text-gold-400 text-xs font-bold">2027</span>
+                            </div>
+                            <div id="agenda-list" class="space-y-4"></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. GALERI KEGIATAN -->
+        <section id="galeri" class="py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="inline-block px-3.5 py-1.5 rounded-full bg-gold-100 text-gold-600 text-xs font-bold uppercase tracking-wider mb-3">Dokumentasi</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">Galeri Kegiatan &amp; Momen</h2>
+                    </div>
+                    <div class="flex flex-wrap gap-2" id="gallery-filters">
+                        <button type="button" data-filter="semua" class="gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition">Semua</button>
+                        <button type="button" data-filter="Akademik" class="gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-navy-50 transition">Akademik</button>
+                        <button type="button" data-filter="Kegiatan" class="gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-navy-50 transition">Kegiatan</button>
+                        <button type="button" data-filter="Prestasi" class="gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-navy-50 transition">Prestasi</button>
+                    </div>
+                </div>
+                <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 7. BANNER AJAKAN SPMB 2027/2028 (HALAMAN PENUH DI spmb.html) -->
+        <section id="spmb-cta" class="py-20 bg-gradient-to-b from-navy-950 to-navy-900 text-white relative overflow-hidden">
+            <div class="absolute inset-0 pattern-grid opacity-30 pointer-events-none"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="rounded-3xl bg-white/10 border border-white/15 backdrop-blur-md p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-10">
+                    <div class="max-w-2xl space-y-4">
+                        <span id="home-spmb-status" class="inline-block px-3.5 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/30 text-gold-400 text-xs font-bold uppercase tracking-wider">SPMB 2027/2028 Dibuka</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Sistem Penerimaan Murid Baru (SPMB)</h2>
+                        <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                            Pendaftaran calon murid baru <span class="cms-school-name">SMP Muhammadiyah Cipanas</span> tersedia di halaman khusus SPMB lengkap dengan jadwal gelombang, syarat berkas, FAQ, dan formulir registrasi online.
+                        </p>
+                        <div id="home-spmb-waves" class="flex flex-wrap gap-3 pt-1"></div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                        <a href="spmb.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm sm:text-base shadow-lg shadow-gold-500/25 hover:-translate-y-0.5 transition-all whitespace-nowrap">
+                            Buka Formulir SPMB
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                        <a href="#program" class="inline-flex items-center justify-center px-8 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm transition whitespace-nowrap">
+                            Lihat Program Sekolah
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. KONTAK & LOKASI -->
+        <section id="kontak" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-navy-50 text-navy-900 text-xs font-bold uppercase tracking-wider mb-3">Hubungi Kami</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">Kontak &amp; Lokasi Sekolah</h2>
+                    <p class="mt-3 text-slate-600">Silakan kunjungi kampus kami atau kirimkan pesan untuk informasi PPDB, kunjungan sekolah, maupun kerja sama.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs font-bold uppercase tracking-wider text-gold-600">Alamat</p>
+                                <p id="contact-address" class="mt-1.5 text-sm font-semibold text-navy-900"></p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs font-bold uppercase tracking-wider text-gold-600">Telepon &amp; WhatsApp</p>
+                                <p id="contact-phone" class="mt-1.5 text-sm font-semibold text-navy-900 whitespace-pre-line"></p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs font-bold uppercase tracking-wider text-gold-600">Email Resmi</p>
+                                <p id="contact-email" class="mt-1.5 text-sm font-semibold text-navy-900 break-all"></p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs font-bold uppercase tracking-wider text-gold-600">Jam Operasional</p>
+                                <p id="contact-hours" class="mt-1.5 text-sm font-semibold text-navy-900 whitespace-pre-line"></p>
+                            </div>
+                        </div>
+
+                        <div class="rounded-3xl border border-slate-200 overflow-hidden bg-navy-50 p-3 shadow-sm space-y-3">
+                            <iframe
+                                id="contact-map-iframe"
+                                src="https://maps.google.com/maps?q=SMP+Muhammadiyah+Cipanas,+Jl.+Sukasari+No.+47,+Sindanglaya,+Cipanas,+Cianjur&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                                class="w-full h-64 rounded-2xl border-0 bg-slate-200"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Peta Lokasi SMP Muhammadiyah Cipanas"
+                            ></iframe>
+                            <a id="contact-maps-link" href="https://www.google.com/maps/search/?api=1&query=SMP+Muhammadiyah+Cipanas+Jl.+Sukasari+No.+47+Sindanglaya+Cipanas+Cianjur" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold transition">
+                                Buka di Google Maps
+                                <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <form id="contact-form" class="rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-8 space-y-5">
+                            <h3 class="text-xl font-extrabold text-navy-900">Kirim Pesan Cepat</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="c-nama" class="block text-sm font-bold text-slate-700 mb-1.5">Nama Anda</label>
+                                    <input id="c-nama" type="text" required placeholder="Nama lengkap" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="c-email" class="block text-sm font-bold text-slate-700 mb-1.5">Email</label>
+                                    <input id="c-email" type="email" required placeholder="email@contoh.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="c-subjek" class="block text-sm font-bold text-slate-700 mb-1.5">Subjek</label>
+                                <input id="c-subjek" type="text" required placeholder="Pertanyaan seputar SPMB / Akademik" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="c-pesan" class="block text-sm font-bold text-slate-700 mb-1.5">Pesan</label>
+                                <textarea id="c-pesan" rows="4" required placeholder="Tuliskan pesan Anda di sini..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none text-sm resize-none"></textarea>
+                            </div>
+                            <button id="contact-submit-btn" type="submit" class="w-full py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 disabled:opacity-60 text-navy-950 font-extrabold text-sm shadow-md transition">
+                                Kirim Pesan Sekarang
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-300 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center shrink-0 overflow-hidden">
+                            <img src="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png" alt="Logo" class="cms-logo-img w-full h-full object-contain" onerror="this.style.display='none';">
+                        </div>
+                        <span class="cms-school-name text-lg font-extrabold text-white">SMP Muhammadiyah Cipanas</span>
+                    </div>
+                    <p id="footer-desc" class="text-sm text-slate-400 max-w-sm leading-relaxed"></p>
+                    <p id="footer-address" class="text-xs text-slate-400"></p>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-gold-400 mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#profil" class="hover:text-white transition">Profil Sekolah</a></li>
+                        <li><a href="#program" class="hover:text-white transition">Program Pendidikan</a></li>
+                        <li><a href="ekstrakurikuler.html" class="hover:text-white transition">Ekstrakurikuler &amp; Ortom</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-4">
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-gold-400 mb-4">Layanan Informasi</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#berita" class="hover:text-white transition">Berita &amp; Agenda</a></li>
+                        <li><a href="#galeri" class="hover:text-white transition">Galeri Kegiatan</a></li>
+                        <li><a href="spmb.html" class="hover:text-white transition">SPMB 2027/2028</a></li>
+                        <li><a href="#kontak" class="hover:text-white transition">Hubungi Kami</a></li>
+                        <li>
+                            <a href="admin.html" rel="nofollow" class="inline-flex items-center gap-1.5 text-slate-400 hover:text-gold-400 text-xs font-semibold transition">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/>
+                                </svg>
+                                Portal Pengelola (Internal)
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2027 <span class="cms-school-name">IT SMP Muhammadiyah Cipanas</span>. Hak Cipta Dilindungi.</p>
+                <p id="footer-sync-status">Portal Resmi Sekolah • Sindanglaya, Cipanas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL ARTIKEL BERITA -->
+    <div id="news-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+        <div class="w-full max-w-2xl rounded-3xl bg-white shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+            <div id="news-modal-banner" class="h-44 bg-gradient-to-r from-navy-900 to-navy-700 p-6 flex items-end justify-between relative overflow-hidden">
+                <img id="news-modal-img" src="" alt="" class="hidden absolute inset-0 w-full h-full object-cover">
+                <div id="news-modal-overlay" class="hidden absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/30 to-transparent"></div>
+                <span id="news-modal-cat" class="relative z-10 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-extrabold uppercase tracking-wider">Kategori</span>
+                <button type="button" id="close-news-modal" aria-label="Tutup artikel" class="z-10 absolute top-4 right-4 w-9 h-9 rounded-full bg-navy-950/50 hover:bg-navy-950 text-white flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-4">
+                <p id="news-modal-date" class="text-xs font-semibold text-slate-500"></p>
+                <h3 id="news-modal-title" class="text-2xl font-extrabold text-navy-900 leading-snug"></h3>
+                <div id="news-modal-body" class="text-slate-600 text-sm sm:text-base leading-relaxed space-y-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL LIGHTBOX GALERI -->
+    <div id="gallery-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-navy-950/85 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title">
+        <div class="w-full max-w-xl rounded-3xl bg-white shadow-2xl overflow-hidden relative">
+            <button type="button" id="close-gallery-modal" aria-label="Tutup galeri" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-navy-950/60 hover:bg-navy-950 text-white flex items-center justify-center transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <div id="gallery-modal-visual" class="h-64 w-full flex items-center justify-center overflow-hidden"></div>
+            <div class="p-6">
+                <span id="gallery-modal-cat" class="inline-block px-2.5 py-1 rounded-md bg-navy-50 text-navy-900 text-xs font-bold mb-2"></span>
+                <h3 id="gallery-modal-title" class="text-xl font-extrabold text-navy-900"></h3>
+                <p id="gallery-modal-desc" class="mt-2 text-sm text-slate-600 leading-relaxed"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL BUKTI REGISTRASI PPDB -->
+    <div id="ppdb-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-navy-950/80 backdrop-blur-sm" role="dialog" aria-modal="true">
+        <div id="ppdb-receipt-card" class="w-full max-w-lg rounded-3xl bg-white shadow-2xl overflow-hidden border border-slate-200">
+            <div class="bg-navy-900 text-white p-6 text-center flex flex-col items-center">
+                <div class="w-14 h-14 rounded-xl bg-white p-1.5 mb-3 shadow-md overflow-hidden">
+                    <img src="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png" alt="Logo" class="cms-logo-img w-full h-full object-contain" onerror="this.style.display='none';">
+                </div>
+                <p class="text-xs font-bold uppercase tracking-widest text-gold-400">Bukti Registrasi Sementara</p>
+                <h3 class="text-2xl font-extrabold mt-1">PPDB 2027/2028</h3>
+                <p class="cms-school-name text-xs text-slate-200 mt-1 font-semibold">SMP Muhammadiyah Cipanas</p>
+                <p id="receipt-school-address" class="text-[11px] text-slate-300 mt-0.5">Jl. Sukasari No. 47, Ds. Sindanglaya, Kec. Cipanas, Kab. Cianjur</p>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="rounded-2xl bg-gold-50 border border-gold-400/40 p-4 text-center">
+                    <p class="text-xs font-semibold text-gold-600 uppercase">Nomor Pendaftaran Unik</p>
+                    <p id="receipt-no" class="text-2xl font-extrabold tracking-wider text-navy-900 mt-1">SMPM-2027-0000</p>
+                </div>
+                <div class="text-sm space-y-2.5 divide-y divide-slate-100">
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">Nama Lengkap</span><span id="receipt-nama" class="font-bold text-navy-900 text-right"></span></div>
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">NISN</span><span id="receipt-nisn" class="font-bold text-navy-900 text-right"></span></div>
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">Asal Sekolah</span><span id="receipt-asal" class="font-bold text-navy-900 text-right"></span></div>
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">Jalur Pilihan</span><span id="receipt-jalur" class="font-bold text-navy-900 text-right"></span></div>
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">No. HP Wali</span><span id="receipt-hp" class="font-bold text-navy-900 text-right"></span></div>
+                    <div class="flex justify-between gap-4 pt-2"><span class="text-slate-500">Email</span><span id="receipt-email" class="font-bold text-navy-900 text-right break-all"></span></div>
+                </div>
+                <div class="pt-3 flex gap-2 no-print">
+                    <button type="button" id="copy-reg-no-btn" class="px-4 py-3 rounded-xl bg-gold-100 hover:bg-gold-200 text-navy-950 font-bold text-sm transition">Salin No</button>
+                    <button type="button" onclick="window.print()" class="flex-1 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition">Cetak Bukti</button>
+                    <button type="button" id="close-ppdb-modal" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button id="back-to-top-btn" type="button" aria-label="Kembali ke atas" class="fixed bottom-6 right-6 z-40 hidden w-11 h-11 rounded-full bg-navy-900 hover:bg-navy-800 text-gold-400 border border-gold-400/40 shadow-xl items-center justify-center transition-all hover:-translate-y-0.5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
+    </button>
+
+    <!-- TOAST NOTIFIKASI -->
+    <div id="toast" class="fixed bottom-20 right-6 z-[90] hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-navy-900 text-white shadow-2xl border border-gold-400/40 max-w-sm">
+        <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <p id="toast-message" class="text-sm font-semibold"></p>
+    </div>
+
+    <!-- KONEKSI BACKEND SUPABASE (Opsional — otomatis fallback ke localStorage bila belum diaktifkan) -->
+    <script src="backend-config.js"></script>
+    <script src="supabase-client.js"></script>
+
+    <!-- SCRIPT UTAMA HALAMAN PUBLIK -->
+    <script>
+        (function () {
+            function initApp() {
+                try {
+                    var STORAGE_KEY = 'smpm_cipanas_cms_v1';
+                    var DEFAULT_LOGO = 'https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png';
+                    var backendEnabled = Boolean(window.SMPMBackend && typeof window.SMPMBackend.isEnabled === 'function' && window.SMPMBackend.isEnabled());
+
+                    /* === DATA DEFAULT RESMI SEKOLAH (Ganti nomor HP/WA, email & nama kepsek bila belum memakai Supabase) === */
+                    var defaultData = {
+                        school: {
+                            name: 'SMP Muhammadiyah Cipanas',
+                            tagline: 'Islami • Cerdas • Berkarakter',
+                            address: 'Jl. Sukasari No. 47, Ds. Sindanglaya, Kec. Cipanas, Kab. Cianjur',
+                            phone: '(0263) xxx-xxxx\n+62 8xx-xxxx-xxxx',
+                            email: 'info@smpmcipanas.sch.id',
+                            hours: 'Senin – Jumat: 07.00 – 14.30 WIB\nSabtu: 07.30 – 12.00 WIB',
+                            mapsUrl: 'https://www.google.com/maps/search/?api=1&query=SMP+Muhammadiyah+Cipanas+Jl.+Sukasari+No.+47+Sindanglaya+Cipanas+Cianjur',
+                            logoUrl: DEFAULT_LOGO,
+                            footerDesc: 'Membentuk generasi Islami, cerdas, dan berkarakter melalui pendidikan berkualitas yang terintegrasi dengan nilai Al-Islam dan Kemuhammadiyahan.'
+                        },
+                        hero: {
+                            badge: 'Sistem Penerimaan Murid Baru (SPMB) 2027/2028 Dibuka',
+                            title: 'Membentuk Generasi [[Islami, Cerdas]] & Siap Masa Depan',
+                            subtitle: 'SMP Muhammadiyah Cipanas memadukan kurikulum nasional, pembinaan nilai-nilai Al-Islam dan Kemuhammadiyahan, serta literasi teknologi di lingkungan belajar yang sejuk, aman, dan inspiratif di Sindanglaya, Cipanas, Cianjur.',
+                            imageUrl: '',
+                            images: [],
+                            slideInterval: 5,
+                            highlights: [
+                                { label: 'Ciri Khas', value: 'Al-Islam & Tahfidz' },
+                                { label: 'Lokasi Nyaman', value: 'Sindanglaya, Cipanas' }
+                            ],
+                            stats: [
+                                { value: '350+', label: 'Siswa Aktif' },
+                                { value: '28', label: 'Guru & Staf Pendidik' },
+                                { value: '15+', label: 'Ekskul & Ortom' },
+                                { value: '3', label: 'Pilar Program Utama' }
+                            ]
+                        },
+                        profile: {
+                            kepsekName: 'Kepala Sekolah SMP Muhammadiyah Cipanas',
+                            kepsekRole: 'Periode 2027/2028',
+                            kepsekPhotoUrl: '',
+                            greeting: 'Assalamu’alaikum Warahmatullahi Wabarakatuh.',
+                            body: 'Selamat datang di portal resmi SMP Muhammadiyah Cipanas. Di masa remaja yang penuh potensi ini, sekolah berperan penting bukan hanya dalam mengembangkan capaian akademik, tetapi juga membentuk akhlak mulia, kedisiplinan ibadah, dan kemandirian siswa.\nBersama jajaran guru dan staf pendidik yang berdedikasi, kami terus menghadirkan lingkungan belajar yang islami, ramah anak, dan adaptif terhadap perkembangan teknologi agar setiap lulusan siap melangkah ke jenjang SMA/SMK/MA unggulan.',
+                            visi: '“Terwujudnya Generasi Islami yang Berakhlak Mulia, Cerdas, Berprestasi, dan Berwawasan Global.”',
+                            misi: [
+                                'Menanamkan nilai-nilai Al-Islam dan Kemuhammadiyahan melalui pembiasaan ibadah harian, tahfidz Al-Qur\'an, serta keteladanan akhlak mulia.',
+                                'Menyelenggarakan pembelajaran aktif yang inovatif, berpusat pada siswa, dan mengintegrasikan literasi digital serta teknologi informasi.',
+                                'Mengembangkan minat, bakat, dan kepemimpinan peserta didik melalui ekstrakurikuler serta organisasi otonom Muhammadiyah (IPM, HW, Tapak Suci).',
+                                'Membangun sinergi harmonis antara sekolah, orang tua, dan masyarakat di lingkungan Cipanas dalam mendukung tumbuh kembang siswa.'
+                            ]
+                        },
+                        ekskul: [
+                            { name: 'IPM (Ikatan Pelajar Muhammadiyah)', cat: 'organisasi', desc: 'Organisasi pelajar untuk melatih kepemimpinan, dakwah, dan keorganisasian.' },
+                            { name: 'Hizbul Wathan (HW)', cat: 'organisasi', desc: 'Gerakan kepanduan Muhammadiyah yang membentuk karakter mandiri dan tangguh.' },
+                            { name: 'Olimpiade Sains & Matematika', cat: 'akademik', desc: 'Pembinaan khusus siswa berbakat di bidang IPA dan Matematika.' },
+                            { name: 'English & Arabic Club', cat: 'akademik', desc: 'Latihan percakapan, pidato, dan penguasaan kosakata Bahasa Inggris serta Arab.' },
+                            { name: 'Tapak Suci', cat: 'olahraga', desc: 'Seni bela diri Muhammadiyah yang menanamkan keberanian dan sportivitas.' },
+                            { name: 'Futsal & Bola Voli', cat: 'olahraga', desc: 'Pengembangan kebugaran jasmani, kerja sama tim, dan turnamen pelajar.' },
+                            { name: 'Hadroh, Tahsin & Seni Islami', cat: 'seni', desc: 'Apresiasi seni musik Islami dan perbaikan bacaan Al-Qur’an.' },
+                            { name: 'Jurnalistik & Kaligrafi', cat: 'seni', desc: 'Wadah kreativitas menulis berita sekolah serta seni indah menulis Arab.' }
+                        ],
+                        news: [
+                            {
+                                id: 1,
+                                cat: 'Prestasi',
+                                date: '28 Desember 2026',
+                                title: 'Siswa SMP Muhammadiyah Cipanas Raih Prestasi Tapak Suci & Sains Tingkat Kabupaten Cianjur',
+                                excerpt: 'Delegasi siswa berhasil mengharumkan nama sekolah pada kejuaraan bela diri dan kompetisi sains pelajar.',
+                                grad: 'from-navy-900 to-blue-700',
+                                imageUrl: '',
+                                body: 'Kontingen SMP Muhammadiyah Cipanas kembali menorehkan prestasi membanggakan pada ajang kejuaraan Tapak Suci dan Olimpiade Sains tingkat Kabupaten Cianjur.\nCapaian ini merupakan hasil latihan rutin, kedisiplinan, serta bimbingan penuh dari para guru dan pelatih ekstrakurikuler di sekolah.'
+                            },
+                            {
+                                id: 2,
+                                cat: 'Pengumuman',
+                                date: '02 Januari 2027',
+                                title: 'Jadwal & Ketentuan SPMB Gelombang 1 Tahun Ajaran 2027/2028',
+                                excerpt: 'Pendaftaran calon murid baru lulusan SD/MI resmi dibuka mulai 4 Januari hingga 28 Februari 2027.',
+                                grad: 'from-amber-600 to-gold-500',
+                                imageUrl: '',
+                                body: 'SMP Muhammadiyah Cipanas membuka Sistem Penerimaan Murid Baru (SPMB) Tahun Ajaran 2027/2028 Gelombang 1 mulai tanggal 4 Januari sampai dengan 28 Februari 2027.\nTersedia jalur Reguler, Tahfidz Al-Qur’an, Prestasi, serta Beasiswa Muhammadiyah bagi calon murid yang memenuhi persyaratan.'
+                            },
+                            {
+                                id: 3,
+                                cat: 'Kegiatan',
+                                date: '19 Desember 2026',
+                                title: 'Pekan Literasi & Pameran Proyek P5 di Sindanglaya Cipanas',
+                                excerpt: 'Seluruh kelas menampilkan hasil karya kreatif, kewirausahaan muda, dan riset lingkungan sederhana.',
+                                grad: 'from-emerald-700 to-teal-600',
+                                imageUrl: '',
+                                body: 'Sebagai puncak pembelajaran berbasis proyek (P5), siswa SMP Muhammadiyah Cipanas menggelar Pekan Literasi dan pameran karya di halaman sekolah Jl. Sukasari No. 47, Ds. Sindanglaya.\nKegiatan ini disambut antusias oleh orang tua siswa dan warga sekitar sekolah.'
+                            },
+                            {
+                                id: 4,
+                                cat: 'Prestasi',
+                                date: '10 Desember 2026',
+                                title: 'Prestasi Lomba Tahfidz & MTQ Pelajar Tingkat Kecamatan Cipanas',
+                                excerpt: 'Peserta didik tampil percaya diri dengan bacaan tartil dan hafalan Al-Qur’an yang kuat.',
+                                grad: 'from-indigo-800 to-navy-900',
+                                imageUrl: '',
+                                body: 'Alhamdulillah, perwakilan siswa SMP Muhammadiyah Cipanas berhasil meraih juara pada ajang Lomba Tahfidz dan MTQ Pelajar tingkat Kecamatan Cipanas.\nSemoga prestasi ini menjadi motivasi bagi seluruh siswa untuk terus mencintai dan mengamalkan Al-Qur’an.'
+                            }
+                        ],
+                        agenda: [
+                            { day: '12', month: 'Jan', title: 'Sosialisasi SPMB Gelombang 1', meta: 'Aula Sekolah • 09.00 WIB' },
+                            { day: '24', month: 'Jan', title: 'Kegiatan Bina Iman & Tahfidz Bersama', meta: 'Masjid Sekolah • 07.30 WIB' },
+                            { day: '15', month: 'Feb', title: 'Pentas Kreativitas & Pameran Proyek Siswa', meta: 'Halaman Sekolah • 08.30 WIB' },
+                            { day: '08', month: 'Mar', title: 'Penilaian Tengah Semester Genap', meta: 'Seluruh Ruang Kelas' }
+                        ],
+                        gallery: [
+                            { id: 1, cat: 'Akademik', title: 'Praktikum Laboratorium IPA', desc: 'Siswa melakukan pengamatan dan percobaan sains secara berkelompok.', grad: 'from-navy-900 to-blue-600', imageUrl: '' },
+                            { id: 2, cat: 'Kegiatan', title: 'Sholat Dhuha & Tadarus Pagi', desc: 'Pembiasaan ibadah pagi untuk membangun ketenangan hati dan disiplin siswa.', grad: 'from-gold-600 to-amber-500', imageUrl: '' },
+                            { id: 3, cat: 'Prestasi', title: 'Apresiasi Juara Tapak Suci & Sains', desc: 'Penyerahan penghargaan bagi siswa berprestasi di halaman sekolah.', grad: 'from-emerald-700 to-teal-500', imageUrl: '' },
+                            { id: 4, cat: 'Akademik', title: 'Pembelajaran Komputer & Informatika', desc: 'Pengenalan teknologi digital dan dasar pemrograman di laboratorium komputer.', grad: 'from-slate-800 to-navy-800', imageUrl: '' },
+                            { id: 5, cat: 'Kegiatan', title: 'Perkemahan Hizbul Wathan', desc: 'Kegiatan kepanduan alam terbuka untuk melatih kemandirian dan kerja sama.', grad: 'from-purple-800 to-indigo-700', imageUrl: '' },
+                            { id: 6, cat: 'Prestasi', title: 'Lomba Tahfidz & Seni Islami', desc: 'Penampilan terbaik siswa pada kompetisi keagamaan dan seni Islami.', grad: 'from-sky-800 to-navy-900', imageUrl: '' }
+                        ],
+                        ppdb: {
+                            open: true,
+                            waves: [
+                                { name: 'Gelombang 1', period: '4 Jan – 28 Feb 2027', status: 'Dibuka' },
+                                { name: 'Gelombang 2', period: '1 Mar – 30 Apr 2027', status: 'Mendatang' }
+                            ],
+                            applicants: []
+                        },
+                        messages: []
+                    };
+
+                    function byId(id) { return document.getElementById(id); }
+                    function on(target, evt, fn, opts) {
+                        var el = typeof target === 'string' ? byId(target) : target;
+                        if (el && el.addEventListener) el.addEventListener(evt, fn, opts);
+                    }
+                    function setText(id, val) {
+                        var el = byId(id);
+                        if (el) el.textContent = val == null ? '' : String(val);
+                    }
+                    function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+                    function escapeHtml(str) {
+                        return String(str == null ? '' : str)
+                            .replace(/&/g, '&amp;')
+                            .replace(/</g, '&lt;')
+                            .replace(/>/g, '&gt;')
+                            .replace(/"/g, '&quot;')
+                            .replace(/'/g, '&#39;');
+                    }
+
+                    function safeUrl(url) {
+                        var s = String(url || '').trim();
+                        if (!s) return '';
+                        if (s.indexOf('https://') === 0 || s.indexOf('http://') === 0 || s.indexOf('data:image/') === 0) return s;
+                        if (s.indexOf(':') === -1) return s;
+                        return '';
+                    }
+
+                    function normalizeData(rawObj) {
+                        var base = clone(defaultData);
+                        var p = rawObj && typeof rawObj === 'object' ? rawObj : {};
+                        var m = Object.assign(base, p, {
+                            school: Object.assign(clone(defaultData.school), p.school || {}),
+                            hero: Object.assign(clone(defaultData.hero), p.hero || {}),
+                            profile: Object.assign(clone(defaultData.profile), p.profile || {}),
+                            ppdb: Object.assign(clone(defaultData.ppdb), p.ppdb || {})
+                        });
+                        if (!Array.isArray(m.hero.stats)) m.hero.stats = clone(defaultData.hero.stats);
+                        if (!Array.isArray(m.hero.images)) m.hero.images = [];
+                        m.hero.images = m.hero.images.map(function (it) {
+                            if (typeof it === 'string') return { url: safeUrl(it), caption: '' };
+                            if (it && typeof it === 'object') {
+                                return { url: safeUrl(it.url), caption: String(it.caption || '').trim() };
+                            }
+                            return { url: '', caption: '' };
+                        }).filter(function (it) { return Boolean(it.url); });
+                        if (!m.hero.images.length && safeUrl(m.hero.imageUrl)) {
+                            m.hero.images = [{ url: safeUrl(m.hero.imageUrl), caption: '' }];
+                        }
+                        m.hero.imageUrl = m.hero.images.length ? m.hero.images[0].url : '';
+                        m.hero.slideInterval = (p.hero && p.hero.slideInterval !== undefined && p.hero.slideInterval !== '' && !isNaN(Number(p.hero.slideInterval)))
+                            ? Math.max(0, Math.min(30, Math.round(Number(p.hero.slideInterval))))
+                            : 5;
+                        if (!Array.isArray(m.hero.highlights)) m.hero.highlights = clone(defaultData.hero.highlights);
+                        m.hero.highlights = m.hero.highlights.slice(0, 2).map(function (it) {
+                            if (it && typeof it === 'object') {
+                                return { label: String(it.label || ''), value: String(it.value || '') };
+                            }
+                            return { label: '', value: '' };
+                        });
+                        while (m.hero.highlights.length < 2) m.hero.highlights.push({ label: '', value: '' });
+                        if (!Array.isArray(m.profile.misi)) m.profile.misi = clone(defaultData.profile.misi);
+                        if (!Array.isArray(m.ekskul)) m.ekskul = clone(defaultData.ekskul);
+                        if (!Array.isArray(m.news)) m.news = clone(defaultData.news);
+                        if (!Array.isArray(m.agenda)) m.agenda = clone(defaultData.agenda);
+                        if (!Array.isArray(m.gallery)) m.gallery = clone(defaultData.gallery);
+                        if (!Array.isArray(m.ppdb.waves)) m.ppdb.waves = clone(defaultData.ppdb.waves);
+                        if (!Array.isArray(m.ppdb.applicants)) m.ppdb.applicants = [];
+                        if (!Array.isArray(m.messages)) m.messages = [];
+                        return m;
+                    }
+
+                    function loadLocalData() {
+                        try {
+                            var raw = localStorage.getItem(STORAGE_KEY);
+                            return raw ? normalizeData(JSON.parse(raw)) : clone(defaultData);
+                        } catch (e) {
+                            return clone(defaultData);
+                        }
+                    }
+
+                    var siteData = loadLocalData();
+                    var currentEkskulFilter = 'semua';
+                    var currentNewsFilter = 'semua';
+                    var currentGalleryFilter = 'semua';
+                    var toastTimer = null;
+
+                    function showToast(msg) {
+                        var toast = byId('toast');
+                        var toastMsg = byId('toast-message');
+                        if (!toast || !toastMsg) return;
+                        toastMsg.textContent = msg;
+                        toast.classList.remove('hidden');
+                        toast.classList.add('flex');
+                        if (toastTimer) clearTimeout(toastTimer);
+                        toastTimer = setTimeout(function () {
+                            toast.classList.add('hidden');
+                            toast.classList.remove('flex');
+                        }, 4200);
+                    }
+
+                    function renderHeroTitle(rawTitle) {
+                        var el = byId('hero-title');
+                        if (!el) return;
+                        var text = String(rawTitle || defaultData.hero.title);
+                        var parts = text.split(/(\[\[.*?\]\])/g);
+                        el.innerHTML = parts.map(function (part) {
+                            if (part.indexOf('[[') === 0 && part.slice(-2) === ']]') {
+                                return '<span class="text-gold-400">' + escapeHtml(part.slice(2, -2)) + '</span>';
+                            }
+                            return escapeHtml(part);
+                        }).join('');
+                    }
+
+                    var heroSlides = [];
+                    var heroSlideIndex = 0;
+                    var heroSlideTimer = null;
+                    var heroSlideIntervalSec = 5;
+                    var heroCarouselPaused = false;
+                    var heroRenderedSignature = '';
+
+                    function stopHeroAutoSlide() {
+                        if (heroSlideTimer) {
+                            clearInterval(heroSlideTimer);
+                            heroSlideTimer = null;
+                        }
+                    }
+
+                    function goToHeroSlide(idx) {
+                        if (!heroSlides.length) return;
+                        heroSlideIndex = ((idx % heroSlides.length) + heroSlides.length) % heroSlides.length;
+
+                        var track = byId('hero-carousel-track');
+                        if (track) {
+                            track.querySelectorAll('.hero-slide-item').forEach(function (item, i) {
+                                var active = i === heroSlideIndex;
+                                item.className = 'hero-slide-item absolute inset-0 transition-opacity duration-500 ease-in-out ' +
+                                    (active ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none');
+                            });
+                        }
+
+                        var dotsEl = byId('hero-carousel-dots');
+                        if (dotsEl) {
+                            dotsEl.querySelectorAll('.hero-dot-btn').forEach(function (dot, i) {
+                                var active = i === heroSlideIndex;
+                                dot.setAttribute('aria-current', active ? 'true' : 'false');
+                                dot.className = active
+                                    ? 'hero-dot-btn w-5 h-2 rounded-full bg-gold-400 transition-all'
+                                    : 'hero-dot-btn w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition-all';
+                            });
+                        }
+
+                        var capEl = byId('hero-carousel-caption');
+                        if (capEl) {
+                            var capText = String((heroSlides[heroSlideIndex] && heroSlides[heroSlideIndex].caption) || '').trim();
+                            if (capText) {
+                                capEl.textContent = capText;
+                                capEl.className = 'absolute inset-x-0 bottom-0 z-10 px-4 pt-8 ' +
+                                    (heroSlides.length > 1 ? 'pb-7' : 'pb-3') +
+                                    ' bg-gradient-to-t from-navy-950/85 via-navy-950/45 to-transparent text-xs sm:text-sm font-semibold text-white leading-snug pointer-events-none';
+                            } else {
+                                capEl.textContent = '';
+                                capEl.classList.add('hidden');
+                            }
+                        }
+                    }
+
+                    function startHeroAutoSlide() {
+                        stopHeroAutoSlide();
+                        if (heroSlides.length <= 1 || heroSlideIntervalSec <= 0 || heroCarouselPaused || document.hidden) return;
+                        heroSlideTimer = setInterval(function () {
+                            goToHeroSlide(heroSlideIndex + 1);
+                        }, heroSlideIntervalSec * 1000);
+                    }
+
+                    function renderHeroCarousel(rawSlides, intervalSec) {
+                        var carousel = byId('hero-carousel');
+                        var track = byId('hero-carousel-track');
+                        var dotsEl = byId('hero-carousel-dots');
+                        var prevBtn = byId('hero-prev-btn');
+                        var nextBtn = byId('hero-next-btn');
+                        var capEl = byId('hero-carousel-caption');
+                        var heroSvg = byId('hero-default-svg');
+                        var heroWrap = byId('hero-media-wrap');
+                        if (!carousel || !track || !heroSvg || !heroWrap) return;
+
+                        var cleanSlides = (Array.isArray(rawSlides) ? rawSlides : []).map(function (it) {
+                            return { url: safeUrl(it && it.url), caption: String((it && it.caption) || '').trim() };
+                        }).filter(function (it) { return Boolean(it.url); });
+
+                        heroSlides = cleanSlides;
+                        heroSlideIntervalSec = (typeof intervalSec === 'number' && !isNaN(intervalSec)) ? intervalSec : 5;
+
+                        if (!cleanSlides.length) {
+                            stopHeroAutoSlide();
+                            heroRenderedSignature = '[]';
+                            heroSlideIndex = 0;
+                            track.innerHTML = '';
+                            if (dotsEl) { dotsEl.innerHTML = ''; dotsEl.classList.add('hidden'); dotsEl.classList.remove('flex'); }
+                            if (prevBtn) { prevBtn.classList.add('hidden'); prevBtn.classList.remove('flex'); }
+                            if (nextBtn) { nextBtn.classList.add('hidden'); nextBtn.classList.remove('flex'); }
+                            if (capEl) { capEl.textContent = ''; capEl.classList.add('hidden'); }
+                            carousel.classList.add('hidden');
+                            heroSvg.classList.remove('hidden');
+                            heroWrap.classList.add('p-4');
+                            heroWrap.classList.remove('p-1.5');
+                            return;
+                        }
+
+                        heroSvg.classList.add('hidden');
+                        carousel.classList.remove('hidden');
+                        heroWrap.classList.remove('p-4');
+                        heroWrap.classList.add('p-1.5');
+
+                        var sig = JSON.stringify(cleanSlides);
+                        if (sig !== heroRenderedSignature) {
+                            heroRenderedSignature = sig;
+                            heroSlideIndex = 0;
+                            track.innerHTML = cleanSlides.map(function (sl, i) {
+                                var altText = sl.caption || ('Foto ' + siteData.school.name + ' ' + (i + 1));
+                                return '<div class="hero-slide-item absolute inset-0 transition-opacity duration-500 ease-in-out ' +
+                                    (i === 0 ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none') + '">' +
+                                    '<img src="' + escapeHtml(sl.url) + '" alt="' + escapeHtml(altText) + '" class="w-full h-full object-cover" onerror="this.classList.add(\'hidden\'); if(this.nextElementSibling) this.nextElementSibling.classList.remove(\'hidden\');">' +
+                                    '<div class="hidden w-full h-full bg-navy-900 text-slate-300 text-xs flex items-center justify-center text-center px-4">Foto tidak dapat dimuat</div>' +
+                                '</div>';
+                            }).join('');
+
+                            if (dotsEl) {
+                                dotsEl.innerHTML = cleanSlides.length > 1
+                                    ? cleanSlides.map(function (_, i) {
+                                        return '<button type="button" data-hero-dot="' + i + '" aria-label="Tampilkan foto ' + (i + 1) + '" class="hero-dot-btn w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition-all"></button>';
+                                    }).join('')
+                                    : '';
+                                dotsEl.querySelectorAll('.hero-dot-btn').forEach(function (dot) {
+                                    on(dot, 'click', function () {
+                                        goToHeroSlide(Number(dot.dataset.heroDot));
+                                        startHeroAutoSlide();
+                                    });
+                                });
+                            }
+                        }
+
+                        var hasMulti = cleanSlides.length > 1;
+                        if (prevBtn) { prevBtn.classList.toggle('hidden', !hasMulti); prevBtn.classList.toggle('flex', hasMulti); }
+                        if (nextBtn) { nextBtn.classList.toggle('hidden', !hasMulti); nextBtn.classList.toggle('flex', hasMulti); }
+                        if (dotsEl) { dotsEl.classList.toggle('hidden', !hasMulti); dotsEl.classList.toggle('flex', hasMulti); }
+
+                        goToHeroSlide(heroSlideIndex);
+                        startHeroAutoSlide();
+                    }
+
+                    function initHeroCarouselEvents() {
+                        var carousel = byId('hero-carousel');
+                        on('hero-prev-btn', 'click', function () {
+                            goToHeroSlide(heroSlideIndex - 1);
+                            startHeroAutoSlide();
+                        });
+                        on('hero-next-btn', 'click', function () {
+                            goToHeroSlide(heroSlideIndex + 1);
+                            startHeroAutoSlide();
+                        });
+                        if (carousel) {
+                            on(carousel, 'mouseenter', function () {
+                                heroCarouselPaused = true;
+                                stopHeroAutoSlide();
+                            });
+                            on(carousel, 'mouseleave', function () {
+                                heroCarouselPaused = false;
+                                startHeroAutoSlide();
+                            });
+                            on(carousel, 'focusin', function () {
+                                heroCarouselPaused = true;
+                                stopHeroAutoSlide();
+                            });
+                            on(carousel, 'focusout', function (e) {
+                                if (!carousel.contains(e.relatedTarget)) {
+                                    heroCarouselPaused = false;
+                                    startHeroAutoSlide();
+                                }
+                            });
+                            var touchStartX = null;
+                            on(carousel, 'touchstart', function (e) {
+                                if (e.touches && e.touches.length === 1) touchStartX = e.touches[0].clientX;
+                            }, { passive: true });
+                            on(carousel, 'touchend', function (e) {
+                                if (touchStartX === null || !e.changedTouches || !e.changedTouches.length) return;
+                                var dx = e.changedTouches[0].clientX - touchStartX;
+                                touchStartX = null;
+                                if (heroSlides.length > 1 && Math.abs(dx) >= 40) {
+                                    goToHeroSlide(dx < 0 ? heroSlideIndex + 1 : heroSlideIndex - 1);
+                                    startHeroAutoSlide();
+                                }
+                            }, { passive: true });
+                        }
+                        on(document, 'visibilitychange', function () {
+                            if (document.hidden) stopHeroAutoSlide();
+                            else startHeroAutoSlide();
+                        });
+                    }
+                    function renderIdentityAndHero() {
+                        var s = siteData.school;
+                        var h = siteData.hero;
+                        document.title = s.name + ' — ' + s.tagline;
+                        document.querySelectorAll('.cms-school-name').forEach(function (el) { el.textContent = s.name; });
+                        document.querySelectorAll('.cms-school-tagline').forEach(function (el) { el.textContent = s.tagline; });
+                        document.querySelectorAll('.cms-logo-img').forEach(function (img) {
+                            img.style.display = '';
+                            img.src = safeUrl(s.logoUrl) || DEFAULT_LOGO;
+                        });
+
+                        setText('hero-badge-text', siteData.ppdb.open ? h.badge : 'Informasi SPMB Tahun Ajaran 2027/2028');
+                        var ping = byId('hero-badge-ping');
+                        var dot = byId('hero-badge-dot');
+                        if (ping) ping.classList.toggle('hidden', !siteData.ppdb.open);
+                        if (dot) dot.className = 'relative inline-flex rounded-full h-2.5 w-2.5 ' + (siteData.ppdb.open ? 'bg-gold-500' : 'bg-slate-400');
+
+                        renderHeroTitle(h.title);
+                        setText('hero-subtitle', h.subtitle);
+
+                        var slidesToRender = (Array.isArray(h.images) && h.images.length)
+                            ? h.images
+                            : (h.imageUrl ? [{ url: h.imageUrl, caption: '' }] : []);
+                        renderHeroCarousel(slidesToRender, h.slideInterval);
+
+                        for (var hi = 0; hi < 2; hi++) {
+                            var defHl = defaultData.hero.highlights[hi] || { label: '', value: '' };
+                            var curHl = (h.highlights && h.highlights[hi]) || {};
+                            setText('hero-hl-' + hi + '-lbl', String(curHl.label || '').trim() || defHl.label);
+                            setText('hero-hl-' + hi + '-val', String(curHl.value || '').trim() || defHl.value);
+                        }
+
+                        var statsGrid = byId('hero-stats-grid');
+                        if (statsGrid) {
+                            statsGrid.innerHTML = (h.stats || []).slice(0, 4).map(function (st, idx) {
+                                var valColor = idx % 2 === 0 ? 'text-gold-400' : 'text-white';
+                                return '<div class="rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm p-5 text-center hover:bg-white/15 transition">' +
+                                    '<p class="text-3xl sm:text-4xl font-extrabold ' + valColor + '">' + escapeHtml(st.value) + '</p>' +
+                                    '<p class="mt-1 text-sm font-medium text-slate-200">' + escapeHtml(st.label) + '</p>' +
+                                '</div>';
+                            }).join('');
+                        }
+
+                        setText('contact-address', s.address);
+                        setText('contact-phone', s.phone);
+                        setText('contact-email', s.email);
+                        setText('contact-hours', s.hours);
+                        setText('footer-desc', s.footerDesc);
+                        setText('footer-address', s.address);
+                        setText('receipt-school-address', s.address);
+
+                        var mapsLink = byId('contact-maps-link');
+                        var cleanMaps = safeUrl(s.mapsUrl);
+                        if (mapsLink && cleanMaps) mapsLink.href = cleanMaps;
+
+                        var pill = byId('ppdb-cloud-pill');
+                        var footStatus = byId('footer-sync-status');
+                        if (pill) pill.classList.toggle('hidden', !backendEnabled);
+                        if (footStatus) {
+                            footStatus.textContent = backendEnabled
+                                ? 'Portal Resmi • Terhubung Online (Supabase)'
+                                : 'Portal Resmi Sekolah • Sindanglaya, Cipanas';
+                        }
+                    }
+
+                    function renderProfile() {
+                        var p = siteData.profile;
+                        setText('kepsek-name', p.kepsekName);
+                        setText('kepsek-role', p.kepsekRole);
+                        setText('kepsek-greeting', p.greeting);
+                        setText('profile-visi', p.visi);
+
+                        var kImg = byId('kepsek-photo-img');
+                        var kSvg = byId('kepsek-default-svg');
+                        var cleanKUrl = safeUrl(p.kepsekPhotoUrl);
+                        if (kImg && kSvg) {
+                            if (cleanKUrl) { kImg.src = cleanKUrl; kImg.classList.remove('hidden'); kSvg.classList.add('hidden'); }
+                            else { kImg.classList.add('hidden'); kSvg.classList.remove('hidden'); }
+                        }
+
+                        var bodyBox = byId('kepsek-body');
+                        if (bodyBox) {
+                            var paras = String(p.body || '').split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean);
+                            bodyBox.innerHTML = paras.map(function (t) { return '<p>' + escapeHtml(t) + '</p>'; }).join('');
+                        }
+
+                        var misiList = byId('profile-misi-list');
+                        if (misiList) {
+                            misiList.innerHTML = (p.misi || []).map(function (m, i) {
+                                return '<li class="flex items-start gap-4">' +
+                                    '<span class="w-8 h-8 rounded-lg bg-navy-900 text-gold-400 font-extrabold text-sm flex items-center justify-center shrink-0">' + (i + 1) + '</span>' +
+                                    '<p class="text-slate-700 leading-relaxed">' + escapeHtml(m) + '</p>' +
+                                '</li>';
+                            }).join('');
+                        }
+                    }
+
+                    function renderEkskul() {
+                        var grid = byId('ekskul-grid');
+                        if (!grid) return;
+                        var items = currentEkskulFilter === 'semua'
+                            ? siteData.ekskul
+                            : siteData.ekskul.filter(function (i) { return i.cat === currentEkskulFilter; });
+                        var colors = {
+                            organisasi: 'bg-purple-50 text-purple-700',
+                            akademik: 'bg-blue-50 text-blue-700',
+                            olahraga: 'bg-emerald-50 text-emerald-700',
+                            seni: 'bg-amber-50 text-amber-700'
+                        };
+                        grid.innerHTML = items.map(function (it) {
+                            return '<div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-navy-200 hover:shadow-md transition">' +
+                                '<span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase ' + (colors[it.cat] || 'bg-slate-100 text-slate-700') + '">' + escapeHtml(it.cat) + '</span>' +
+                                '<h4 class="mt-2 font-bold text-navy-900">' + escapeHtml(it.name) + '</h4>' +
+                                '<p class="mt-1 text-xs text-slate-600 leading-relaxed">' + escapeHtml(it.desc) + '</p>' +
+                            '</div>';
+                        }).join('');
+                    }
+
+                    function renderNewsAndAgenda() {
+                        var grid = byId('news-grid');
+                        var modal = byId('news-modal');
+                        if (grid) {
+                            var items = currentNewsFilter === 'semua'
+                                ? siteData.news
+                                : siteData.news.filter(function (n) { return n.cat === currentNewsFilter; });
+                            if (!items.length) {
+                                grid.innerHTML = '<div class="sm:col-span-2 p-8 rounded-2xl bg-slate-50 border border-slate-200 text-center text-sm text-slate-500">Belum ada berita pada kategori ini.</div>';
+                            } else {
+                                grid.innerHTML = items.map(function (n) {
+                                    var imgSrc = safeUrl(n.imageUrl);
+                                    return '<article class="rounded-2xl bg-slate-50 border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col">' +
+                                        '<div class="h-36 bg-gradient-to-br ' + escapeHtml(n.grad || 'from-navy-900 to-blue-700') + ' p-4 flex items-end relative overflow-hidden">' +
+                                            (imgSrc ? '<img src="' + escapeHtml(imgSrc) + '" alt="' + escapeHtml(n.title) + '" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display=\'none\';">' +
+                                                '<div class="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent"></div>' : '') +
+                                            '<span class="relative z-10 px-2.5 py-1 rounded-md bg-white/95 text-navy-900 text-[11px] font-extrabold uppercase">' + escapeHtml(n.cat) + '</span>' +
+                                        '</div>' +
+                                        '<div class="p-5 flex-1 flex flex-col">' +
+                                            '<p class="text-xs font-medium text-slate-500">' + escapeHtml(n.date) + '</p>' +
+                                            '<h3 class="mt-1.5 text-lg font-extrabold text-navy-900 leading-snug">' + escapeHtml(n.title) + '</h3>' +
+                                            '<p class="mt-2 text-sm text-slate-600 flex-1">' + escapeHtml(n.excerpt) + '</p>' +
+                                            '<button type="button" data-news-id="' + escapeHtml(n.id) + '" class="open-news-btn mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-navy-900 hover:text-gold-600 transition">Baca Selengkapnya &rarr;</button>' +
+                                        '</div>' +
+                                    '</article>';
+                                }).join('');
+                                grid.querySelectorAll('.open-news-btn').forEach(function (btn) {
+                                    on(btn, 'click', function () {
+                                        var found = siteData.news.find(function (x) { return String(x.id) === String(btn.dataset.newsId); });
+                                        if (!found || !modal) return;
+                                        var banner = byId('news-modal-banner');
+                                        var mImg = byId('news-modal-img');
+                                        var mOvl = byId('news-modal-overlay');
+                                        if (banner) banner.className = 'h-44 bg-gradient-to-r ' + (found.grad || 'from-navy-900 to-navy-700') + ' p-6 flex items-end justify-between relative overflow-hidden';
+                                        var fUrl = safeUrl(found.imageUrl);
+                                        if (mImg && mOvl) {
+                                            if (fUrl) { mImg.src = fUrl; mImg.alt = found.title; mImg.classList.remove('hidden'); mOvl.classList.remove('hidden'); }
+                                            else { mImg.classList.add('hidden'); mOvl.classList.add('hidden'); }
+                                        }
+                                        setText('news-modal-cat', found.cat);
+                                        setText('news-modal-date', found.date);
+                                        setText('news-modal-title', found.title);
+                                        var bodyEl = byId('news-modal-body');
+                                        if (bodyEl) {
+                                            bodyEl.innerHTML = String(found.body || '').split(/\n+/).map(function (s) { return s.trim(); }).filter(Boolean)
+                                                .map(function (t) { return '<p>' + escapeHtml(t) + '</p>'; }).join('');
+                                        }
+                                        modal.classList.remove('hidden');
+                                        modal.classList.add('flex');
+                                    });
+                                });
+                            }
+                        }
+
+                        var agendaEl = byId('agenda-list');
+                        if (agendaEl) {
+                            agendaEl.innerHTML = (siteData.agenda || []).map(function (a, i) {
+                                var dateBox = i === 0 ? 'bg-gold-500 text-navy-950' : 'bg-white text-navy-900';
+                                return '<div class="flex gap-4 p-3.5 rounded-2xl bg-white/10 border border-white/10">' +
+                                    '<div class="w-14 h-14 rounded-xl ' + dateBox + ' flex flex-col items-center justify-center shrink-0">' +
+                                        '<span class="text-lg font-extrabold leading-none">' + escapeHtml(a.day) + '</span>' +
+                                        '<span class="text-[11px] font-bold uppercase">' + escapeHtml(a.month) + '</span>' +
+                                    '</div>' +
+                                    '<div class="min-w-0">' +
+                                        '<h4 class="text-sm font-bold leading-snug">' + escapeHtml(a.title) + '</h4>' +
+                                        '<p class="text-xs text-slate-300 mt-1">' + escapeHtml(a.meta) + '</p>' +
+                                    '</div>' +
+                                '</div>';
+                            }).join('');
+                        }
+                    }
+
+                    function renderGallery() {
+                        var grid = byId('gallery-grid');
+                        var modal = byId('gallery-modal');
+                        if (!grid) return;
+                        var items = currentGalleryFilter === 'semua'
+                            ? siteData.gallery
+                            : siteData.gallery.filter(function (g) { return g.cat === currentGalleryFilter; });
+                        grid.innerHTML = items.map(function (g) {
+                            var imgSrc = safeUrl(g.imageUrl);
+                            return '<button type="button" data-gallery-id="' + escapeHtml(g.id) + '" class="gallery-card text-left group rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl transition">' +
+                                '<div class="h-44 bg-gradient-to-br ' + escapeHtml(g.grad || 'from-navy-900 to-blue-600') + ' p-4 flex flex-col justify-between relative overflow-hidden">' +
+                                    (imgSrc ? '<img src="' + escapeHtml(imgSrc) + '" alt="' + escapeHtml(g.title) + '" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.style.display=\'none\';">' +
+                                        '<div class="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent"></div>' : '') +
+                                    '<span class="relative z-10 self-start px-2.5 py-1 rounded-md bg-navy-950/55 backdrop-blur-sm text-white text-xs font-bold">' + escapeHtml(g.cat) + '</span>' +
+                                    (!imgSrc ? '<svg class="w-16 h-16 text-white/25 self-end group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z"/></svg>' : '') +
+                                '</div>' +
+                                '<div class="p-4">' +
+                                    '<h4 class="font-bold text-navy-900 group-hover:text-gold-600 transition">' + escapeHtml(g.title) + '</h4>' +
+                                    '<p class="text-xs text-slate-500 mt-1 line-clamp-1">' + escapeHtml(g.desc) + '</p>' +
+                                '</div>' +
+                            '</button>';
+                        }).join('');
+
+                        grid.querySelectorAll('.gallery-card').forEach(function (card) {
+                            on(card, 'click', function () {
+                                var found = siteData.gallery.find(function (x) { return String(x.id) === String(card.dataset.galleryId); });
+                                if (!found || !modal) return;
+                                var vis = byId('gallery-modal-visual');
+                                var fUrl = safeUrl(found.imageUrl);
+                                if (vis) {
+                                    if (fUrl) {
+                                        vis.className = 'h-72 w-full bg-navy-950 flex items-center justify-center overflow-hidden';
+                                        vis.innerHTML = '<img src="' + escapeHtml(fUrl) + '" alt="' + escapeHtml(found.title) + '" class="w-full h-full object-cover">';
+                                    } else {
+                                        vis.className = 'h-64 w-full bg-gradient-to-br ' + escapeHtml(found.grad || 'from-navy-900 to-blue-600') + ' flex items-center justify-center';
+                                        vis.innerHTML = '<svg class="w-24 h-24 text-white/40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z"/></svg>';
+                                    }
+                                }
+                                setText('gallery-modal-cat', found.cat);
+                                setText('gallery-modal-title', found.title);
+                                setText('gallery-modal-desc', found.desc);
+                                modal.classList.remove('hidden');
+                                modal.classList.add('flex');
+                            });
+                        });
+                    }
+
+                    function renderPpdbSection() {
+                        var statusEl = byId('home-spmb-status');
+                        if (statusEl) {
+                            statusEl.textContent = siteData.ppdb.open ? 'SPMB 2027/2028 Dibuka' : 'SPMB 2027/2028 Ditutup Sementara';
+                        }
+                        var wavesEl = byId('home-spmb-waves');
+                        if (wavesEl) {
+                            wavesEl.innerHTML = (siteData.ppdb.waves || []).map(function (w) {
+                                var dotCls = w.status === 'Dibuka' ? 'bg-emerald-400' : (w.status === 'Ditutup' ? 'bg-red-400' : 'bg-slate-400');
+                                return '<div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 text-xs">' +
+                                    '<span class="w-2 h-2 rounded-full ' + dotCls + ' shrink-0"></span>' +
+                                    '<span class="font-bold text-white">' + escapeHtml(w.name) + ':</span>' +
+                                    '<span class="text-slate-200">' + escapeHtml(w.period) + '</span>' +
+                                '</div>';
+                            }).join('');
+                        }
+                    }
+
+                    function renderAll() {
+                        renderIdentityAndHero();
+                        renderProfile();
+                        renderNewsAndAgenda();
+                        renderGallery();
+                        renderPpdbSection();
+                    }
+
+                    /* MENU HAMBURGER */
+                    var mobileMenuBtn = byId('mobile-menu-btn');
+                    var mobileMenu = byId('mobile-menu');
+                    var hamIcon = byId('hamburger-icon');
+                    var closeIcon = byId('close-menu-icon');
+                    on(mobileMenuBtn, 'click', function () {
+                        if (!mobileMenu) return;
+                        var isHidden = mobileMenu.classList.contains('hidden');
+                        mobileMenu.classList.toggle('hidden');
+                        if (hamIcon) hamIcon.classList.toggle('hidden', isHidden);
+                        if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
+                        mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+                    });
+                    document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+                        on(link, 'click', function () {
+                            if (mobileMenu) mobileMenu.classList.add('hidden');
+                            if (hamIcon) hamIcon.classList.remove('hidden');
+                            if (closeIcon) closeIcon.classList.add('hidden');
+                            if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        });
+                    });
+
+                    /* TAB PROFIL */
+                    var profileTabs = document.querySelectorAll('.profile-tab-btn');
+                    var profilePanels = document.querySelectorAll('.profile-tab-panel');
+                    profileTabs.forEach(function (btn) {
+                        on(btn, 'click', function () {
+                            var target = btn.dataset.tab;
+                            profileTabs.forEach(function (t) {
+                                var active = t === btn;
+                                t.setAttribute('aria-selected', String(active));
+                                t.className = active
+                                    ? 'profile-tab-btn px-5 py-3 rounded-xl text-sm font-bold transition-all bg-navy-900 text-white shadow-md shadow-navy-900/20'
+                                    : 'profile-tab-btn px-5 py-3 rounded-xl text-sm font-bold transition-all bg-slate-100 text-slate-700 hover:bg-navy-50 hover:text-navy-900';
+                            });
+                            profilePanels.forEach(function (panel) {
+                                panel.classList.toggle('hidden', panel.id !== 'tab-' + target);
+                            });
+                        });
+                    });
+
+                    /* FILTER EKSKUL / BERITA / GALERI */
+                    var ekskulBtns = document.querySelectorAll('.ekskul-filter-btn');
+                    ekskulBtns.forEach(function (btn) {
+                        on(btn, 'click', function () {
+                            currentEkskulFilter = btn.dataset.filter;
+                            ekskulBtns.forEach(function (b) {
+                                b.className = b === btn
+                                    ? 'ekskul-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition'
+                                    : 'ekskul-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-navy-50 transition';
+                            });
+                            renderEkskul();
+                        });
+                    });
+
+                    var newsBtns = document.querySelectorAll('.news-filter-btn');
+                    newsBtns.forEach(function (btn) {
+                        on(btn, 'click', function () {
+                            currentNewsFilter = btn.dataset.filter;
+                            newsBtns.forEach(function (b) {
+                                b.className = b === btn
+                                    ? 'news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition'
+                                    : 'news-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-navy-50 transition';
+                            });
+                            renderNewsAndAgenda();
+                        });
+                    });
+
+                    var galBtns = document.querySelectorAll('.gallery-filter-btn');
+                    galBtns.forEach(function (btn) {
+                        on(btn, 'click', function () {
+                            currentGalleryFilter = btn.dataset.filter;
+                            galBtns.forEach(function (b) {
+                                b.className = b === btn
+                                    ? 'gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-navy-900 text-white transition'
+                                    : 'gallery-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700 hover:bg-navy-50 transition';
+                            });
+                            renderGallery();
+                        });
+                    });
+
+                    /* TUTUP MODAL */
+                    var newsModal = byId('news-modal');
+                    var galModal = byId('gallery-modal');
+                    var ppdbModal = byId('ppdb-modal');
+                    function closeNewsModal() { if (newsModal) { newsModal.classList.add('hidden'); newsModal.classList.remove('flex'); } }
+                    function closeGalModal() { if (galModal) { galModal.classList.add('hidden'); galModal.classList.remove('flex'); } }
+                    function closePpdbModal() { if (ppdbModal) { ppdbModal.classList.add('hidden'); ppdbModal.classList.remove('flex'); } }
+                    on('close-news-modal', 'click', closeNewsModal);
+                    on(newsModal, 'click', function (e) { if (e.target === newsModal) closeNewsModal(); });
+                    on('close-gallery-modal', 'click', closeGalModal);
+                    on(galModal, 'click', function (e) { if (e.target === galModal) closeGalModal(); });
+                    on('close-ppdb-modal', 'click', closePpdbModal);
+                    on(ppdbModal, 'click', function (e) { if (e.target === ppdbModal) closePpdbModal(); });
+                    on(document, 'keydown', function (e) {
+                        if (e.key === 'Escape') { closeNewsModal(); closeGalModal(); closePpdbModal(); }
+                    });
+
+                    /* SUBMIT PPDB (Supabase Online atau Fallback localStorage) */
+                    var ppdbForm = byId('ppdb-form');
+                    var ppdbSubmitBtn = byId('ppdb-submit-btn');
+                    var nisnRegex = new RegExp('^\\d{10}$');
+                    var emailRegex = new RegExp('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$');
+
+                    on(ppdbForm, 'submit', async function (e) {
+                        e.preventDefault();
+                        var errBox = byId('ppdb-error');
+                        function showErr(msg) {
+                            if (errBox) { errBox.textContent = msg; errBox.classList.remove('hidden'); }
+                            else { showToast(msg); }
+                        }
+                        var nama = (byId('ppdb-nama') ? byId('ppdb-nama').value : '').trim();
+                        var nisn = (byId('ppdb-nisn') ? byId('ppdb-nisn').value : '').trim();
+                        var asal = (byId('ppdb-asal') ? byId('ppdb-asal').value : '').trim();
+                        var jalur = byId('ppdb-jalur') ? byId('ppdb-jalur').value : '';
+                        var hp = (byId('ppdb-hp') ? byId('ppdb-hp').value : '').trim();
+                        var email = (byId('ppdb-email') ? byId('ppdb-email').value : '').trim();
+
+                        if (!nama || !nisn || !asal || !jalur || !hp || !email) { showErr('Mohon lengkapi seluruh kolom bertanda bintang (*).'); return; }
+                        if (!nisnRegex.test(nisn)) { showErr('NISN harus terdiri dari tepat 10 digit angka.'); return; }
+                        var hpDigits = hp.replace(/[^0-9]/g, '');
+                        if (hpDigits.length < 8 || hpDigits.length > 15) { showErr('Nomor HP / WhatsApp wali tidak valid (8–15 digit angka).'); return; }
+                        if (!emailRegex.test(email)) { showErr('Format alamat email tidak valid.'); return; }
+                        if (errBox) errBox.classList.add('hidden');
+
+                        var payload = { nama: nama, nisn: nisn, asal: asal, jalur: jalur, hp: hp, email: email };
+                        var receipt = null;
+                        if (ppdbSubmitBtn) ppdbSubmitBtn.disabled = true;
+
+                        try {
+                            if (backendEnabled) {
+                                receipt = await window.SMPMBackend.submitPpdb(payload);
+                            } else {
+                                var regNo = 'SMPM-2027-' + Math.floor(1000 + Math.random() * 9000);
+                                receipt = {
+                                    id: Date.now(),
+                                    regNo: regNo,
+                                    nama: nama,
+                                    nisn: nisn,
+                                    asal: asal,
+                                    jalur: jalur,
+                                    hp: hp,
+                                    email: email,
+                                    status: 'Menunggu',
+                                    date: new Date().toLocaleDateString('id-ID')
+                                };
+                                var localCopy = loadLocalData();
+                                localCopy.ppdb.applicants.unshift(receipt);
+                                localStorage.setItem(STORAGE_KEY, JSON.stringify(localCopy));
+                                siteData = localCopy;
+                            }
+
+                            setText('receipt-no', receipt.regNo);
+                            setText('receipt-nama', receipt.nama);
+                            setText('receipt-nisn', receipt.nisn);
+                            setText('receipt-asal', receipt.asal);
+                            setText('receipt-jalur', receipt.jalur);
+                            setText('receipt-hp', receipt.hp);
+                            setText('receipt-email', receipt.email);
+                            if (ppdbModal) { ppdbModal.classList.remove('hidden'); ppdbModal.classList.add('flex'); }
+                            if (ppdbForm) ppdbForm.reset();
+                            showToast('Pendaftaran PPDB berhasil dikirim! Nomor: ' + receipt.regNo);
+                        } catch (err) {
+                            console.error('PPDB submit error:', err);
+                            var errCode = err && err.code ? String(err.code) : '';
+                            var errMsg = err && err.message ? String(err.message) : '';
+                            if (errCode === '42501' || errMsg.toLowerCase().indexOf('permission denied') >= 0) {
+                                showErr('Izin akses database PPDB belum aktif (42501). Pastikan supabase-schema.sql terbaru sudah dijalankan di SQL Editor Supabase.');
+                            } else if (errMsg.toLowerCase().indexOf('failed to fetch') >= 0 || errMsg.toLowerCase().indexOf('network') >= 0) {
+                                showErr('Gagal terhubung ke server. Periksa koneksi internet Anda lalu coba lagi.');
+                            } else {
+                                showErr('Gagal mengirim pendaftaran.' + (errMsg ? ' [Detail: ' + errMsg + ']' : ' Silakan coba lagi.'));
+                            }
+                        } finally {
+                            if (ppdbSubmitBtn) ppdbSubmitBtn.disabled = false;
+                        }
+                    });
+
+                    /* SALIN NOMOR PENDAFTARAN */
+                    on('copy-reg-no-btn', 'click', function () {
+                        var el = byId('receipt-no');
+                        if (!el) return;
+                        var ta = document.createElement('textarea');
+                        ta.value = el.textContent;
+                        document.body.appendChild(ta);
+                        ta.select();
+                        try { document.execCommand('copy'); showToast('Nomor pendaftaran berhasil disalin!'); }
+                        catch (err) { showToast('Tidak dapat menyalin nomor secara otomatis.'); }
+                        document.body.removeChild(ta);
+                    });
+
+                    /* SUBMIT PESAN KONTAK */
+                    var emailRegex = new RegExp('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$');
+                    var contactForm = byId('contact-form');
+                    var contactSubmitBtn = byId('contact-submit-btn');
+                    on(contactForm, 'submit', async function (e) {
+                        e.preventDefault();
+                        var nama = (byId('c-nama') ? byId('c-nama').value : '').trim();
+                        var email = (byId('c-email') ? byId('c-email').value : '').trim();
+                        var subjek = (byId('c-subjek') ? byId('c-subjek').value : '').trim();
+                        var pesan = (byId('c-pesan') ? byId('c-pesan').value : '').trim();
+                        if (!nama || !email || !pesan) { showToast('Mohon lengkapi nama, email, dan isi pesan.'); return; }
+                        if (!emailRegex.test(email)) { showToast('Format email pengirim tidak valid.'); return; }
+                        if (contactSubmitBtn) contactSubmitBtn.disabled = true;
+
+                        try {
+                            if (backendEnabled) {
+                                await window.SMPMBackend.submitMessage({ nama: nama, email: email, subjek: subjek, pesan: pesan });
+                            } else {
+                                var localCopy = loadLocalData();
+                                localCopy.messages.unshift({
+                                    id: Date.now(),
+                                    nama: nama,
+                                    email: email,
+                                    subjek: subjek || 'Pesan Website',
+                                    pesan: pesan,
+                                    date: new Date().toLocaleDateString('id-ID')
+                                });
+                                localStorage.setItem(STORAGE_KEY, JSON.stringify(localCopy));
+                                siteData = localCopy;
+                            }
+                            if (contactForm) contactForm.reset();
+                            showToast('Pesan Anda berhasil dikirim! Tim sekolah akan segera menanggapi.');
+                        } catch (err) {
+                            console.error('Contact submit error:', err);
+                            var cCode = err && err.code ? String(err.code) : '';
+                            var cMsg = err && err.message ? String(err.message) : '';
+                            if (cCode === '42501' || cMsg.toLowerCase().indexOf('permission denied') >= 0) {
+                                showToast('Izin database Kontak belum aktif (42501). Jalankan ulang supabase-schema.sql terbaru.');
+                            } else if (cMsg.toLowerCase().indexOf('failed to fetch') >= 0 || cMsg.toLowerCase().indexOf('network') >= 0) {
+                                showToast('Gagal terhubung ke server. Periksa koneksi internet Anda.');
+                            } else {
+                                showToast('Gagal mengirim pesan.' + (cMsg ? ' (' + cMsg + ')' : ' Silakan coba beberapa saat lagi.'));
+                            }
+                        } finally {
+                            if (contactSubmitBtn) contactSubmitBtn.disabled = false;
+                        }
+                    });
+
+                    /* SCROLL SPY, SHADOW HEADER & BACK TO TOP */
+                    var mainHeader = byId('main-header');
+                    var backToTopBtn = byId('back-to-top-btn');
+                    var desktopNavLinks = document.querySelectorAll('.desktop-nav-link');
+                    var sectionIds = ['beranda', 'profil', 'program', 'berita', 'galeri', 'kontak'];
+                    function updateScrollUI() {
+                        var y = window.scrollY || window.pageYOffset || 0;
+                        if (mainHeader) mainHeader.classList.toggle('shadow-md', y > 20);
+                        if (backToTopBtn) {
+                            backToTopBtn.classList.toggle('hidden', y < 420);
+                            backToTopBtn.classList.toggle('flex', y >= 420);
+                        }
+                        var currentId = 'beranda';
+                        for (var i = 0; i < sectionIds.length; i++) {
+                            var sec = byId(sectionIds[i]);
+                            if (sec && sec.offsetTop - 130 <= y) currentId = sectionIds[i];
+                        }
+                        desktopNavLinks.forEach(function (link) {
+                            var active = link.dataset.navLink === currentId;
+                            link.className = active
+                                ? 'desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-navy-900 bg-navy-50 transition whitespace-nowrap'
+                                : 'desktop-nav-link px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-semibold text-slate-600 hover:bg-navy-50 hover:text-navy-900 transition whitespace-nowrap';
+                        });
+                    }
+                    on(window, 'scroll', updateScrollUI, { passive: true });
+                    on(backToTopBtn, 'click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+                    /* SINKRONISASI LOKAL (jika mode offline/localStorage) */
+                    on(window, 'storage', function (e) {
+                        if (!backendEnabled && e && e.key === STORAGE_KEY) {
+                            siteData = loadLocalData();
+                            renderAll();
+                        }
+                    });
+
+                    /* RENDER AWAL & AMBIL DATA TERBARU DARI SUPABASE */
+                    initHeroCarouselEvents();
+                    renderAll();
+                    updateScrollUI();
+                    renderAll();
+                    updateScrollUI();
+
+                    if (backendEnabled) {
+                        window.SMPMBackend.fetchPublicSite()
+                            .then(function (remoteData) {
+                                if (remoteData && typeof remoteData === 'object') {
+                                    siteData = normalizeData(remoteData);
+                                    renderAll();
+                                }
+                            })
+                            .catch(function (err) {
+                                console.warn('Gagal memuat konten dari Supabase, memakai tampilan default/cache:', err);
+                            });
+                    }
+                } catch (err) {
+                    console.error('Error inisialisasi halaman publik:', err);
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initApp);
+            } else {
+                initApp();
+            }
+        })();
+    </script>
+</body>
+</html>

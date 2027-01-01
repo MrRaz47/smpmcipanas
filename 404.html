@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Tidak Ditemukan (404) — SMP Muhammadiyah Cipanas</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#0f2b5b">
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        /* Konfigurasi palet warna selaras dengan index.html */
+        try {
+            if (typeof tailwind !== 'undefined') {
+                tailwind.config = {
+                    theme: {
+                        extend: {
+                            fontFamily: {
+                                sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+                            },
+                            colors: {
+                                navy: {
+                                    800: '#122c59',
+                                    900: '#0f2b5b',
+                                    950: '#081833'
+                                },
+                                gold: {
+                                    400: '#e5b54f',
+                                    500: '#d9a036'
+                                }
+                            }
+                        }
+                    }
+                };
+            }
+        } catch (err) {
+            console.warn('Tailwind config skipped:', err);
+        }
+    </script>
+    <style>
+        .pattern-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white flex items-center justify-center p-4 relative overflow-hidden">
+    <div class="absolute inset-0 pattern-grid opacity-40 pointer-events-none"></div>
+
+    <main class="relative w-full max-w-lg rounded-3xl bg-white/10 border border-white/15 backdrop-blur-md p-8 sm:p-10 text-center shadow-2xl space-y-6">
+        <!-- Logo Sekolah -->
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-white p-1.5 shadow-lg flex items-center justify-center overflow-hidden">
+            <img
+                src="https://raw.githubusercontent.com/MrRaz47/smpmnew/refs/heads/main/Logo%20SMPM%20Baru.png"
+                alt="Logo SMP Muhammadiyah Cipanas"
+                class="w-full h-full object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            >
+            <svg class="w-9 h-9 hidden" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <circle cx="20" cy="20" r="16" fill="#0f2b5b"/>
+                <circle cx="20" cy="20" r="7" fill="#d9a036"/>
+            </svg>
+        </div>
+
+        <div class="space-y-2">
+            <p class="text-6xl sm:text-7xl font-extrabold tracking-tight text-gold-400">404</p>
+            <h1 class="text-xl sm:text-2xl font-extrabold text-white">Halaman Tidak Ditemukan</h1>
+            <p class="text-sm text-slate-200 leading-relaxed">
+                Maaf, alamat yang Anda tuju tidak tersedia atau telah dipindahkan. Silakan kembali ke beranda resmi <strong>SMP Muhammadiyah Cipanas</strong>.
+            </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="index.html" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm shadow-lg transition">
+                Kembali ke Beranda
+            </a>
+            <a href="index.html#ppdb" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm transition">
+                Info PPDB 2027/2028
+            </a>
+        </div>
+
+        <p class="text-[11px] text-slate-300 pt-2 border-t border-white/10">
+            Jl. Sukasari No. 47, Ds. Sindanglaya, Kec. Cipanas, Kab. Cianjur
+        </p>
+    </main>
+</body>
+</html>
