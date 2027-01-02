@@ -530,6 +530,7 @@
                                 <button id="ekskul-cancel-btn" type="button" class="hidden px-4 py-2 rounded-xl bg-slate-200 text-slate-700 text-xs font-bold">Batal Edit</button>
                             </div>
                         </form>
+                        <p class="text-[11px] text-slate-500">Seret &amp; lepas kotak atau tekan tombol <strong>&larr; / &rarr;</strong> untuk mengubah urutan tampil di website. Perubahan langsung tersimpan otomatis.</p>
                         <div id="adm-ekskul-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
                     </div>
                 </section>
@@ -1527,6 +1528,42 @@
                         setVal('f-profile-misi', (p.misi || []).join('\n'));
                     }
 
+var dragEkskulIdx = null;
+                    var ekskulBusy = false;
+
+                    async function moveEkskul(fromIdx, toIdx) {
+                        if (ekskulBusy) return;
+                        if (fromIdx === null || toIdx === null || isNaN(fromIdx) || isNaN(toIdx)) return;
+                        if (fromIdx === toIdx) return;
+                        if (fromIdx < 0 || fromIdx >= siteData.ekskul.length) return;
+                        if (toIdx < 0 || toIdx >= siteData.ekskul.length) return;
+
+                        var prevOrder = siteData.ekskul.slice();
+                        var editIdx = Number(valOf('f-ekskul-idx'));
+                        var editingItem = (editIdx >= 0 && editIdx < siteData.ekskul.length) ? siteData.ekskul[editIdx] : null;
+
+                        var moved = siteData.ekskul.splice(fromIdx, 1)[0];
+                        siteData.ekskul.splice(toIdx, 0, moved);
+
+                        if (editingItem) {
+                            var nextEditIdx = siteData.ekskul.indexOf(editingItem);
+                            if (nextEditIdx >= 0) setVal('f-ekskul-idx', nextEditIdx);
+                        }
+
+                        ekskulBusy = true;
+                        renderEkskulList();
+                        var ok = await persistPublicSite('Urutan ekstrakurikuler disimpan!');
+                        if (!ok) {
+                            siteData.ekskul = prevOrder;
+                            if (editingItem) {
+                                var oldIdx = siteData.ekskul.indexOf(editingItem);
+                                if (oldIdx >= 0) setVal('f-ekskul-idx', oldIdx);
+                            }
+                        }
+                        ekskulBusy = false;
+                        renderEkskulList();
+                    }
+
                     function renderEkskulList() {
                         var el = byId('adm-ekskul-list');
                         if (!el) return;
@@ -1534,19 +1571,96 @@
                             el.innerHTML = '<p class="text-xs text-slate-400">Belum ada ekstrakurikuler.</p>';
                             return;
                         }
+                        var total = siteData.ekskul.length;
                         el.innerHTML = siteData.ekskul.map(function (it, idx) {
-                            return '<div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-3">' +
-                                '<div class="min-w-0">' +
-                                    '<span class="px-2 py-0.5 rounded bg-navy-100 text-navy-900 text-[10px] font-bold uppercase">' + escapeHtml(it.cat) + '</span>' +
-                                    '<p class="font-bold text-sm text-navy-900 mt-1">' + escapeHtml(it.name) + '</p>' +
-                                    '<p class="text-xs text-slate-600 mt-0.5">' + escapeHtml(it.desc) + '</p>' +
+                            var isFirst = idx === 0;
+                            var isLast = idx === total - 1;
+                            return '<div data-ekskul-card="' + idx + '" draggable="' + (ekskulBusy ? 'false' : 'true') + '" class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col gap-2 cursor-grab active:cursor-grabbing transition">' +
+                                '<div class="flex flex-wrap items-center justify-between gap-2 select-none">' +
+                                    '<div class="flex items-center gap-1.5 min-w-0">' +
+                                        '<svg class="w-4 h-4 text-slate-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">' +
+                                            '<circle cx="7" cy="5" r="1.4"/><circle cx="13" cy="5" r="1.4"/>' +
+                                            '<circle cx="7" cy="10" r="1.4"/><circle cx="13" cy="10" r="1.4"/>' +
+                                            '<circle cx="7" cy="15" r="1.4"/><circle cx="13" cy="15" r="1.4"/>' +
+                                        '</svg>' +
+                                        '<span class="px-1.5 py-0.5 rounded bg-slate-200 text-slate-700 text-[10px] font-bold">#' + (idx + 1) + '</span>' +
+                                        '<span class="px-2 py-0.5 rounded bg-navy-100 text-navy-900 text-[10px] font-bold uppercase">' + escapeHtml(it.cat) + '</span>' +
+                                    '</div>' +
+                                    '<div class="flex items-center gap-1 shrink-0">' +
+                                        '<button type="button" data-ekskul-prev="' + idx + '" title="Geser ke posisi sebelumnya"' + (ekskulBusy || isFirst ? ' disabled' : '') + ' class="px-2 py-1 rounded-lg bg-white border border-slate-300 hover:bg-navy-50 text-[11px] font-bold text-navy-900 disabled:opacity-40 disabled:cursor-not-allowed">&larr;</button>' +
+                                        '<button type="button" data-ekskul-next="' + idx + '" title="Geser ke posisi berikutnya"' + (ekskulBusy || isLast ? ' disabled' : '') + ' class="px-2 py-1 rounded-lg bg-white border border-slate-300 hover:bg-navy-50 text-[11px] font-bold text-navy-900 disabled:opacity-40 disabled:cursor-not-allowed">&rarr;</button>' +
+                                        '<button type="button" data-ekskul-edit="' + idx + '" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:bg-navy-50 text-[11px] font-bold text-navy-900">Edit</button>' +
+                                        '<button type="button" data-ekskul-del="' + idx + '"' + (ekskulBusy ? ' disabled' : '') + ' class="px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-[11px] font-bold text-red-700 disabled:opacity-40 disabled:cursor-not-allowed">Hapus</button>' +
+                                    '</div>' +
                                 '</div>' +
-                                '<div class="flex gap-1.5 shrink-0">' +
-                                    '<button type="button" data-ekskul-edit="' + idx + '" class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 hover:bg-navy-50 text-[11px] font-bold text-navy-900">Edit</button>' +
-                                    '<button type="button" data-ekskul-del="' + idx + '" class="px-2.5 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-[11px] font-bold text-red-700">Hapus</button>' +
+                                '<div class="min-w-0">' +
+                                    '<p class="font-bold text-sm text-navy-900">' + escapeHtml(it.name) + '</p>' +
+                                    '<p class="text-xs text-slate-600 mt-0.5">' + escapeHtml(it.desc) + '</p>' +
                                 '</div>' +
                             '</div>';
                         }).join('');
+
+                        function clearDropHighlight(card) {
+                            card.classList.remove('ring-2', 'ring-gold-500', 'border-gold-500', 'bg-gold-50');
+                        }
+
+                        el.querySelectorAll('[data-ekskul-card]').forEach(function (card) {
+                            var idx = Number(card.dataset.ekskulCard);
+
+                            card.addEventListener('dragstart', function (e) {
+                                if (ekskulBusy || (e.target.closest && e.target.closest('button, input, select, textarea, a'))) {
+                                    e.preventDefault();
+                                    return;
+                                }
+                                dragEkskulIdx = idx;
+                                if (e.dataTransfer) {
+                                    e.dataTransfer.effectAllowed = 'move';
+                                    e.dataTransfer.setData('text/plain', String(idx));
+                                }
+                                card.classList.add('opacity-50');
+                            });
+
+                            card.addEventListener('dragover', function (e) {
+                                if (ekskulBusy || dragEkskulIdx === null || dragEkskulIdx === idx) return;
+                                e.preventDefault();
+                                if (e.dataTransfer) e.dataTransfer.dropEffect = 'move';
+                                card.classList.add('ring-2', 'ring-gold-500', 'border-gold-500', 'bg-gold-50');
+                            });
+
+                            card.addEventListener('dragleave', function (e) {
+                                if (!card.contains(e.relatedTarget)) {
+                                    clearDropHighlight(card);
+                                }
+                            });
+
+                            card.addEventListener('drop', function (e) {
+                                if (ekskulBusy || dragEkskulIdx === null) return;
+                                e.preventDefault();
+                                clearDropHighlight(card);
+                                var fromIdx = dragEkskulIdx;
+                                dragEkskulIdx = null;
+                                moveEkskul(fromIdx, idx);
+                            });
+
+                            card.addEventListener('dragend', function () {
+                                dragEkskulIdx = null;
+                                card.classList.remove('opacity-50');
+                                el.querySelectorAll('[data-ekskul-card]').forEach(clearDropHighlight);
+                            });
+                        });
+
+                        el.querySelectorAll('[data-ekskul-prev]').forEach(function (b) {
+                            b.addEventListener('click', function () {
+                                var idx = Number(b.dataset.ekskulPrev);
+                                moveEkskul(idx, idx - 1);
+                            });
+                        });
+                        el.querySelectorAll('[data-ekskul-next]').forEach(function (b) {
+                            b.addEventListener('click', function () {
+                                var idx = Number(b.dataset.ekskulNext);
+                                moveEkskul(idx, idx + 1);
+                            });
+                        });
                         el.querySelectorAll('[data-ekskul-edit]').forEach(function (b) {
                             b.addEventListener('click', function () {
                                 var idx = Number(b.dataset.ekskulEdit);
@@ -1558,10 +1672,12 @@
                                 setVal('f-ekskul-desc', item.desc);
                                 setText('ekskul-submit-btn', 'Update Ekskul');
                                 byId('ekskul-cancel-btn').classList.remove('hidden');
+                                byId('adm-ekskul-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
                             });
                         });
                         el.querySelectorAll('[data-ekskul-del]').forEach(function (b) {
                             b.addEventListener('click', function () {
+                                if (ekskulBusy) return;
                                 var idx = Number(b.dataset.ekskulDel);
                                 var item = siteData.ekskul[idx];
                                 showConfirm('Hapus Ekstrakurikuler', 'Hapus "' + (item ? item.name : '') + '" dari daftar?', async function () {
